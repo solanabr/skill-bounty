@@ -1,0 +1,20 @@
+{
+  "name": "solana-payment-ops-skill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Claude Code skill addon for Solana payment operations, reconciliation, refunds, and launch readiness.",
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/validate-skill.mjs"
+  },
+  "keywords": [
+    "solana",
+    "payments",
+    "skill",
+    "claude-code",
+    "stablecoins",
+    "reconciliation"
+  ],
+  "license": "MIT"
+}
+
