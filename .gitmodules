@@ -1,0 +1,3 @@
+[submodule "solana-payments"]
+	path = solana-payments
+	url = https://github.com/xinaids/solana-payments-skill.git
