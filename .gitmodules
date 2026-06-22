@@ -1,0 +1,3 @@
+[submodule "solana-tokenomics-skill"]
+	path = solana-tokenomics-skill
+	url = https://github.com/zupy-fmartinelli/solana-tokenomics-skill
