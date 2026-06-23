@@ -1,0 +1,22 @@
+# Node / TypeScript
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+
+# Rust / Anchor
+target/
+**/*.rs.bk
+test-ledger/
+.anchor/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Local agent scratch
+CLAUDE.local.md
