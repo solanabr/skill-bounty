@@ -1,0 +1,31 @@
+{
+  "name": "solana-x402-seller-security-skill",
+  "version": "1.0.0",
+  "description": "Security-first agent skill for x402 sellers on Solana. Maps the 2026 academic x402 Security Invariants and the documented attacks to concrete, Solana-aware defenses, plus a zero-dependency heuristic checker. Grounded in a live multi-rail (Base + Solana) production seller.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "x402-seller-lint": "skill/checker/x402-seller-lint.mjs"
+  },
+  "scripts": {
+    "lint": "node skill/checker/x402-seller-lint.mjs",
+    "test": "node --test skill/checker/"
+  },
+  "keywords": [
+    "solana",
+    "x402",
+    "agent",
+    "skill",
+    "security",
+    "payments",
+    "usdc"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Hamet Diallo (DIALLOUBE-RESEARCH)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DIALLOUBE-RESEARCH/solana-x402-seller-security-skill"
+  }
+}
