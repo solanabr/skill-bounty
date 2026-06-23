@@ -1,0 +1,49 @@
+# Dependency directories
+node_modules/
+.pnp
+.pnp.js
+
+# Rust / Anchor build artifacts
+target/
+.anchor/
+test-ledger/
+*.so
+*.d
+
+# TypeScript build output
+dist/
+build/
+out/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Keypairs and wallets (NEVER commit these)
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!anchor.toml
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

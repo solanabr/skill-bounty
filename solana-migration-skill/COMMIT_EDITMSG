@@ -1,0 +1,4 @@
+feat: initial release of solana-migration-skill
+
+Production-grade AI skill for Solana program upgrade and state migration.
+Covers IDL diffing, eager/lazy migration, Anchor realloc, Squads v4, LiteSVM testing.
