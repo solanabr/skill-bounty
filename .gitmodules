@@ -1,0 +1,3 @@
+[submodule "solana-transaction-support-skill"]
+	path = solana-transaction-support-skill
+	url = https://github.com/Kohap/solana-transaction-support-skill.git
