@@ -6,7 +6,7 @@ Ship useful agent skills we can add to Solana AI Kit
 
 ## Submission Link
 
-Public repo or PR link: use the GitHub PR URL for this branch when submitting to Superteam.
+Public repo or PR link: https://github.com/solanabr/skill-bounty/pull/22
 
 ## Questionnaire Answers
 
