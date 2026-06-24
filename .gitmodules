@@ -1,0 +1,3 @@
+[submodule "ext/solana-tokenomics"]
+	path = ext/solana-tokenomics
+	url = https://github.com/Theboyfisco/solana-tokenomics-skill.git
