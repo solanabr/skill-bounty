@@ -1,0 +1,40 @@
+{
+  "name": "solana-position-manager",
+  "submission_type": "seeded_skill_upgrade",
+  "license": "MIT",
+  "implementation_pr": "https://github.com/solanabr/position-manager-skill/pull/7",
+  "implementation_branch": "https://github.com/danielAsaboro/position-manager-skill/tree/feat/solana-position-manager-skill",
+  "source_seed_repo": "https://github.com/solanabr/position-manager-skill",
+  "submission_commit": "3e087ca889d71d1dee340be65015099eef223297",
+  "pool_surfaces": [
+    "Orca Whirlpools",
+    "Raydium CLMM",
+    "Raydium CPMM",
+    "Meteora DLMM",
+    "Meteora DAMM v2"
+  ],
+  "safety": {
+    "read_only_default": true,
+    "requests_private_keys": false,
+    "produces_ready_to_sign_transactions_by_default": false,
+    "structured_error_handling": true
+  },
+  "verification": {
+    "local_commands_passed": [
+      "npm run validate",
+      "npm run sdk:self-test",
+      "bash -n install.sh",
+      "npm test",
+      "npm run test:fetcher"
+    ],
+    "external_output_quality": {
+      "with_skill_assertions": "30/30",
+      "without_skill_assertions": "28/30"
+    },
+    "trigger_evals": {
+      "passed": "20/20",
+      "positive_trigger_rate": 1.0,
+      "negative_false_trigger_rate": 0.0
+    }
+  }
+}
