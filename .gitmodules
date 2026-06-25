@@ -1,0 +1,3 @@
+[submodule "solana-escrow-lifecycle-skill"]
+	path = solana-escrow-lifecycle-skill
+	url = https://github.com/Samswitchy/solana-escrow-lifecycle-skill.git
