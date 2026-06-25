@@ -1,0 +1,3 @@
+[submodule "solana-agent-safety-skill"]
+	path = solana-agent-safety-skill
+	url = https://github.com/Shu-starlight/solana-agent-safety-skill.git
