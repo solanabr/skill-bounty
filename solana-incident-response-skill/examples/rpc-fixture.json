@@ -1,0 +1,47 @@
+{
+  "{\"method\": \"getAccountInfo\", \"params\": [\"Example1111111111111111111111111111111111111\", {\"commitment\": \"confirmed\", \"encoding\": \"base64\"}]}": {
+    "context": {
+      "slot": 123456789
+    },
+    "value": {
+      "data": [
+        "AAAA",
+        "base64"
+      ],
+      "executable": true,
+      "lamports": 1141440,
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "rentEpoch": 0
+    }
+  },
+  "{\"method\": \"getSignaturesForAddress\", \"params\": [\"Example1111111111111111111111111111111111111\", {\"commitment\": \"confirmed\", \"limit\": 2}]}": [
+    {
+      "blockTime": 1782345600,
+      "confirmationStatus": "confirmed",
+      "err": null,
+      "memo": null,
+      "signature": "5abcExampleSignature",
+      "slot": 123456780
+    }
+  ],
+  "{\"method\": \"getTransaction\", \"params\": [\"5abcExampleSignature\", {\"commitment\": \"confirmed\", \"encoding\": \"json\", \"maxSupportedTransactionVersion\": 0}]}": {
+    "blockTime": 1782345600,
+    "meta": {
+      "err": null,
+      "fee": 5000,
+      "logMessages": [
+        "Program Example1111111111111111111111111111111111111 invoke [1]",
+        "Program Example1111111111111111111111111111111111111 success"
+      ]
+    },
+    "slot": 123456780,
+    "transaction": {
+      "message": {
+        "accountKeys": [
+          "Example1111111111111111111111111111111111111",
+          "Attacker11111111111111111111111111111111111"
+        ]
+      }
+    }
+  }
+}

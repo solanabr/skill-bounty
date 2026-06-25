@@ -1,0 +1,4 @@
+examples/*-brief.json
+examples/*-enrichment.json
+__pycache__/
+*.pyc
