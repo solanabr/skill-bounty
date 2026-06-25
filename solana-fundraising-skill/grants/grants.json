@@ -1,0 +1,1913 @@
+[
+  {
+    "name": "Solana Foundation Grants",
+    "type": "grant",
+    "category": [
+      "infrastructure",
+      "consumer",
+      "defi"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$250K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Teams building open-source software or public goods on Solana.",
+    "ecosystem_fit": "Core Solana ecosystem funding for technical milestones.",
+    "application_notes": "Submit via Solana Foundation grants portal with clear milestones and open-source commitment."
+  },
+  {
+    "name": "Superteam Microgrants",
+    "type": "grant",
+    "category": [
+      "consumer",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$1K–$10K",
+    "deadline": "Rolling",
+    "url": "https://superteam.fun",
+    "eligibility": "Builders in Superteam regions with early prototypes.",
+    "ecosystem_fit": "Regional ecosystem activation and founder onboarding.",
+    "application_notes": "Apply through local Superteam chapter; emphasize community contribution."
+  },
+  {
+    "name": "Colosseum Accelerator",
+    "type": "accelerator",
+    "category": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "gaming"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$250K investment",
+    "deadline": "Cohort-based",
+    "url": "https://colosseum.org/accelerator",
+    "eligibility": "Solana-native startups accepted into Colosseum cohorts.",
+    "ecosystem_fit": "Primary Solana accelerator with hackathon pipeline.",
+    "application_notes": "Apply during open cohort windows; hackathon winners get priority."
+  },
+  {
+    "name": "Colosseum Hackathon",
+    "type": "hackathon",
+    "category": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "gaming",
+      "ai"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$5K–$250K prizes",
+    "deadline": "Periodic",
+    "url": "https://colosseum.org/hackathon",
+    "eligibility": "Teams building on Solana during active hackathon seasons.",
+    "ecosystem_fit": "Largest Solana hackathon; strong investor visibility.",
+    "application_notes": "Submit working demo, pitch video, and GitHub repo before deadline."
+  },
+  {
+    "name": "Solana Renaissance Hackathon",
+    "type": "hackathon",
+    "category": [
+      "consumer",
+      "defi",
+      "gaming"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$1M+ total prizes",
+    "deadline": "Annual",
+    "url": "https://solana.com/renaissance",
+    "eligibility": "Global builders during Renaissance season.",
+    "ecosystem_fit": "Flagship ecosystem hackathon with Foundation backing.",
+    "application_notes": "Focus on polished demos and clear Solana value proposition."
+  },
+  {
+    "name": "a16z CSX Accelerator",
+    "type": "accelerator",
+    "category": [
+      "infrastructure",
+      "consumer",
+      "defi"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$500K investment",
+    "deadline": "Cohort-based",
+    "url": "https://a16zcrypto.com/accelerator",
+    "eligibility": "Early crypto startups; global applicants.",
+    "ecosystem_fit": "Top-tier accelerator with crypto-native mentorship.",
+    "application_notes": "Strong team and technical depth required; multi-chain but Solana-friendly."
+  },
+  {
+    "name": "Alliance DAO",
+    "type": "accelerator",
+    "category": [
+      "defi",
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$250K",
+    "deadline": "Cohort-based",
+    "url": "https://alliance.xyz",
+    "eligibility": "Crypto founders accepted into Alliance cohort.",
+    "ecosystem_fit": "Leading crypto accelerator with Solana portfolio companies.",
+    "application_notes": "Apply with traction metrics and clear token/business model."
+  },
+  {
+    "name": "Helius Startup Program",
+    "type": "infrastructure",
+    "category": [
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "RPC credits + grants",
+    "deadline": "Rolling",
+    "url": "https://helius.dev",
+    "eligibility": "Teams needing Solana RPC, DAS, and webhook infrastructure.",
+    "ecosystem_fit": "Infrastructure credits for Solana builders.",
+    "application_notes": "Contact Helius for startup tier; document technical requirements."
+  },
+  {
+    "name": "QuickNode Startup Program",
+    "type": "developer_program",
+    "category": [
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Free tier + credits",
+    "deadline": "Rolling",
+    "url": "https://quicknode.com",
+    "eligibility": "Early-stage teams building on Solana.",
+    "ecosystem_fit": "Multi-chain infra with Solana support.",
+    "application_notes": "Apply for startup credits via QuickNode portal."
+  },
+  {
+    "name": "Metaplex Developer Grants",
+    "type": "grant",
+    "category": [
+      "gaming",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$50K",
+    "deadline": "Rolling",
+    "url": "https://metaplex.com",
+    "eligibility": "Projects using Metaplex NFT standards on Solana.",
+    "ecosystem_fit": "NFT and gaming asset infrastructure.",
+    "application_notes": "Demonstrate Metaplex integration and creator tooling."
+  },
+  {
+    "name": "Jupiter Grants Program",
+    "type": "grant",
+    "category": [
+      "defi"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$10K–$100K",
+    "deadline": "Rolling",
+    "url": "https://jup.ag",
+    "eligibility": "DeFi integrations and ecosystem tools for Jupiter.",
+    "ecosystem_fit": "Solana DeFi liquidity hub.",
+    "application_notes": "Propose integration that drives volume or UX improvement."
+  },
+  {
+    "name": "Solana Hacker Houses",
+    "type": "startup_support",
+    "category": [
+      "infrastructure",
+      "consumer",
+      "defi"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "Workspace + mentorship",
+    "deadline": "Event-based",
+    "url": "https://solana.com/hackerhouse",
+    "eligibility": "Builders attending in-person hacker house events.",
+    "ecosystem_fit": "Ecosystem residency program globally.",
+    "application_notes": "Apply per event location; bring working prototype."
+  },
+  {
+    "name": "Solana Breakpoint Buildathon",
+    "type": "hackathon",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Varies",
+    "deadline": "Annual",
+    "url": "https://solana.com/breakpoint",
+    "eligibility": "Teams participating in Breakpoint build events.",
+    "ecosystem_fit": "Conference-aligned ecosystem visibility.",
+    "application_notes": "Watch for Breakpoint buildathon announcements."
+  },
+  {
+    "name": "Phantom Ecosystem Fund",
+    "type": "startup_support",
+    "category": [
+      "consumer",
+      "defi"
+    ],
+    "stage": [
+      "seed"
+    ],
+    "amount_range": "Strategic",
+    "deadline": "Rolling",
+    "url": "https://phantom.app",
+    "eligibility": "Consumer apps with Phantom wallet integration.",
+    "ecosystem_fit": "Leading Solana wallet distribution.",
+    "application_notes": "Demonstrate wallet UX and user growth."
+  },
+  {
+    "name": "Backpack Ecosystem",
+    "type": "startup_support",
+    "category": [
+      "defi",
+      "consumer"
+    ],
+    "stage": [
+      "seed"
+    ],
+    "amount_range": "Strategic",
+    "deadline": "Rolling",
+    "url": "https://backpack.app",
+    "eligibility": "Teams building on Backpack exchange and wallet.",
+    "ecosystem_fit": "Solana exchange and wallet ecosystem.",
+    "application_notes": "Integration with Backpack SDK preferred."
+  },
+  {
+    "name": "Solana Mobile dApp Store",
+    "type": "developer_program",
+    "category": [
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Distribution",
+    "deadline": "Rolling",
+    "url": "https://solanamobile.com",
+    "eligibility": "Mobile dApps for Saga/Seeker devices.",
+    "ecosystem_fit": "Mobile-first Solana distribution.",
+    "application_notes": "Optimize for mobile wallet and dApp store guidelines."
+  },
+  {
+    "name": "DePIN Grants Solana",
+    "type": "grant",
+    "category": [
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$10K–$100K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "DePIN projects on Solana with hardware or network components.",
+    "ecosystem_fit": "Solana DePIN vertical funding.",
+    "application_notes": "Document network design and token incentive model."
+  },
+  {
+    "name": "AI Agent Grants Solana",
+    "type": "grant",
+    "category": [
+      "ai",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$10K–$100K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "AI agents with on-chain execution on Solana.",
+    "ecosystem_fit": "Emerging AI x crypto vertical on Solana.",
+    "application_notes": "Show agent architecture and Solana transaction flow."
+  },
+  {
+    "name": "Superteam UAE Microgrant",
+    "type": "grant",
+    "category": [
+      "consumer",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$1K–$10K",
+    "deadline": "Rolling",
+    "url": "https://superteam.fun",
+    "eligibility": "Builders based in or building for Superteam UAE community.",
+    "ecosystem_fit": "Regional Solana ecosystem growth via Superteam UAE.",
+    "application_notes": "Apply through regional Superteam lead with prototype demo."
+  },
+  {
+    "name": "Superteam UK Microgrant",
+    "type": "grant",
+    "category": [
+      "consumer",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$1K–$10K",
+    "deadline": "Rolling",
+    "url": "https://superteam.fun",
+    "eligibility": "Builders based in or building for Superteam UK community.",
+    "ecosystem_fit": "Regional Solana ecosystem growth via Superteam UK.",
+    "application_notes": "Apply through regional Superteam lead with prototype demo."
+  },
+  {
+    "name": "Superteam India Microgrant",
+    "type": "grant",
+    "category": [
+      "consumer",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$1K–$10K",
+    "deadline": "Rolling",
+    "url": "https://superteam.fun",
+    "eligibility": "Builders based in or building for Superteam India community.",
+    "ecosystem_fit": "Regional Solana ecosystem growth via Superteam India.",
+    "application_notes": "Apply through regional Superteam lead with prototype demo."
+  },
+  {
+    "name": "Superteam Brazil Microgrant",
+    "type": "grant",
+    "category": [
+      "consumer",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$1K–$10K",
+    "deadline": "Rolling",
+    "url": "https://superteam.fun",
+    "eligibility": "Builders based in or building for Superteam Brazil community.",
+    "ecosystem_fit": "Regional Solana ecosystem growth via Superteam Brazil.",
+    "application_notes": "Apply through regional Superteam lead with prototype demo."
+  },
+  {
+    "name": "Superteam Nigeria Microgrant",
+    "type": "grant",
+    "category": [
+      "consumer",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$1K–$10K",
+    "deadline": "Rolling",
+    "url": "https://superteam.fun",
+    "eligibility": "Builders based in or building for Superteam Nigeria community.",
+    "ecosystem_fit": "Regional Solana ecosystem growth via Superteam Nigeria.",
+    "application_notes": "Apply through regional Superteam lead with prototype demo."
+  },
+  {
+    "name": "Superteam Germany Microgrant",
+    "type": "grant",
+    "category": [
+      "consumer",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$1K–$10K",
+    "deadline": "Rolling",
+    "url": "https://superteam.fun",
+    "eligibility": "Builders based in or building for Superteam Germany community.",
+    "ecosystem_fit": "Regional Solana ecosystem growth via Superteam Germany.",
+    "application_notes": "Apply through regional Superteam lead with prototype demo."
+  },
+  {
+    "name": "Superteam Korea Microgrant",
+    "type": "grant",
+    "category": [
+      "consumer",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$1K–$10K",
+    "deadline": "Rolling",
+    "url": "https://superteam.fun",
+    "eligibility": "Builders based in or building for Superteam Korea community.",
+    "ecosystem_fit": "Regional Solana ecosystem growth via Superteam Korea.",
+    "application_notes": "Apply through regional Superteam lead with prototype demo."
+  },
+  {
+    "name": "Superteam Japan Microgrant",
+    "type": "grant",
+    "category": [
+      "consumer",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$1K–$10K",
+    "deadline": "Rolling",
+    "url": "https://superteam.fun",
+    "eligibility": "Builders based in or building for Superteam Japan community.",
+    "ecosystem_fit": "Regional Solana ecosystem growth via Superteam Japan.",
+    "application_notes": "Apply through regional Superteam lead with prototype demo."
+  },
+  {
+    "name": "Superteam France Microgrant",
+    "type": "grant",
+    "category": [
+      "consumer",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$1K–$10K",
+    "deadline": "Rolling",
+    "url": "https://superteam.fun",
+    "eligibility": "Builders based in or building for Superteam France community.",
+    "ecosystem_fit": "Regional Solana ecosystem growth via Superteam France.",
+    "application_notes": "Apply through regional Superteam lead with prototype demo."
+  },
+  {
+    "name": "Superteam Turkey Microgrant",
+    "type": "grant",
+    "category": [
+      "consumer",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$1K–$10K",
+    "deadline": "Rolling",
+    "url": "https://superteam.fun",
+    "eligibility": "Builders based in or building for Superteam Turkey community.",
+    "ecosystem_fit": "Regional Solana ecosystem growth via Superteam Turkey.",
+    "application_notes": "Apply through regional Superteam lead with prototype demo."
+  },
+  {
+    "name": "Superteam Poland Microgrant",
+    "type": "grant",
+    "category": [
+      "consumer",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$1K–$10K",
+    "deadline": "Rolling",
+    "url": "https://superteam.fun",
+    "eligibility": "Builders based in or building for Superteam Poland community.",
+    "ecosystem_fit": "Regional Solana ecosystem growth via Superteam Poland.",
+    "application_notes": "Apply through regional Superteam lead with prototype demo."
+  },
+  {
+    "name": "Superteam Vietnam Microgrant",
+    "type": "grant",
+    "category": [
+      "consumer",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$1K–$10K",
+    "deadline": "Rolling",
+    "url": "https://superteam.fun",
+    "eligibility": "Builders based in or building for Superteam Vietnam community.",
+    "ecosystem_fit": "Regional Solana ecosystem growth via Superteam Vietnam.",
+    "application_notes": "Apply through regional Superteam lead with prototype demo."
+  },
+  {
+    "name": "Raydium Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Raydium protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Raydium.",
+    "application_notes": "Document Raydium integration plan and expected TVL/users."
+  },
+  {
+    "name": "Orca Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Orca protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Orca.",
+    "application_notes": "Document Orca integration plan and expected TVL/users."
+  },
+  {
+    "name": "Meteora Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Meteora protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Meteora.",
+    "application_notes": "Document Meteora integration plan and expected TVL/users."
+  },
+  {
+    "name": "Kamino Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Kamino protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Kamino.",
+    "application_notes": "Document Kamino integration plan and expected TVL/users."
+  },
+  {
+    "name": "Marinade Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Marinade protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Marinade.",
+    "application_notes": "Document Marinade integration plan and expected TVL/users."
+  },
+  {
+    "name": "Jito Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Jito protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Jito.",
+    "application_notes": "Document Jito integration plan and expected TVL/users."
+  },
+  {
+    "name": "Drift Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Drift protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Drift.",
+    "application_notes": "Document Drift integration plan and expected TVL/users."
+  },
+  {
+    "name": "Marginfi Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Marginfi protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Marginfi.",
+    "application_notes": "Document Marginfi integration plan and expected TVL/users."
+  },
+  {
+    "name": "Sanctum Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Sanctum protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Sanctum.",
+    "application_notes": "Document Sanctum integration plan and expected TVL/users."
+  },
+  {
+    "name": "Pyth Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Pyth protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Pyth.",
+    "application_notes": "Document Pyth integration plan and expected TVL/users."
+  },
+  {
+    "name": "Switchboard Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Switchboard protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Switchboard.",
+    "application_notes": "Document Switchboard integration plan and expected TVL/users."
+  },
+  {
+    "name": "Wormhole Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Wormhole protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Wormhole.",
+    "application_notes": "Document Wormhole integration plan and expected TVL/users."
+  },
+  {
+    "name": "Helium Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Helium protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Helium.",
+    "application_notes": "Document Helium integration plan and expected TVL/users."
+  },
+  {
+    "name": "Render Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Render protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Render.",
+    "application_notes": "Document Render integration plan and expected TVL/users."
+  },
+  {
+    "name": "Hivemapper Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Hivemapper protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Hivemapper.",
+    "application_notes": "Document Hivemapper integration plan and expected TVL/users."
+  },
+  {
+    "name": "Tensor Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Tensor protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Tensor.",
+    "application_notes": "Document Tensor integration plan and expected TVL/users."
+  },
+  {
+    "name": "Magic Eden Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Magic Eden protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Magic Eden.",
+    "application_notes": "Document Magic Eden integration plan and expected TVL/users."
+  },
+  {
+    "name": "Dialect Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Dialect protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Dialect.",
+    "application_notes": "Document Dialect integration plan and expected TVL/users."
+  },
+  {
+    "name": "Squads Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Squads protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Squads.",
+    "application_notes": "Document Squads integration plan and expected TVL/users."
+  },
+  {
+    "name": "Jupiter Lend Integration Grant",
+    "type": "grant",
+    "category": [
+      "defi",
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$25K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Projects integrating Jupiter Lend protocol on Solana.",
+    "ecosystem_fit": "Ecosystem composability with Jupiter Lend.",
+    "application_notes": "Document Jupiter Lend integration plan and expected TVL/users."
+  },
+  {
+    "name": "ETHGlobal Solana",
+    "type": "hackathon",
+    "category": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "gaming"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$5K–$50K prizes",
+    "deadline": "Periodic",
+    "url": "https://colosseum.org/hackathon",
+    "eligibility": "Teams participating in ETHGlobal Solana.",
+    "ecosystem_fit": "Vertical-focused Solana hackathon track.",
+    "application_notes": "Submit working demo and pitch before track deadline."
+  },
+  {
+    "name": "Solana AI Hackathon",
+    "type": "hackathon",
+    "category": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "gaming"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$5K–$50K prizes",
+    "deadline": "Periodic",
+    "url": "https://colosseum.org/hackathon",
+    "eligibility": "Teams participating in Solana AI Hackathon.",
+    "ecosystem_fit": "Vertical-focused Solana hackathon track.",
+    "application_notes": "Submit working demo and pitch before track deadline."
+  },
+  {
+    "name": "Solana DeFi Hackathon",
+    "type": "hackathon",
+    "category": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "gaming"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$5K–$50K prizes",
+    "deadline": "Periodic",
+    "url": "https://colosseum.org/hackathon",
+    "eligibility": "Teams participating in Solana DeFi Hackathon.",
+    "ecosystem_fit": "Vertical-focused Solana hackathon track.",
+    "application_notes": "Submit working demo and pitch before track deadline."
+  },
+  {
+    "name": "Solana Gaming Hackathon",
+    "type": "hackathon",
+    "category": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "gaming"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$5K–$50K prizes",
+    "deadline": "Periodic",
+    "url": "https://colosseum.org/hackathon",
+    "eligibility": "Teams participating in Solana Gaming Hackathon.",
+    "ecosystem_fit": "Vertical-focused Solana hackathon track.",
+    "application_notes": "Submit working demo and pitch before track deadline."
+  },
+  {
+    "name": "Solana Mobile Hackathon",
+    "type": "hackathon",
+    "category": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "gaming"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$5K–$50K prizes",
+    "deadline": "Periodic",
+    "url": "https://colosseum.org/hackathon",
+    "eligibility": "Teams participating in Solana Mobile Hackathon.",
+    "ecosystem_fit": "Vertical-focused Solana hackathon track.",
+    "application_notes": "Submit working demo and pitch before track deadline."
+  },
+  {
+    "name": "Solana Payments Hackathon",
+    "type": "hackathon",
+    "category": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "gaming"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$5K–$50K prizes",
+    "deadline": "Periodic",
+    "url": "https://colosseum.org/hackathon",
+    "eligibility": "Teams participating in Solana Payments Hackathon.",
+    "ecosystem_fit": "Vertical-focused Solana hackathon track.",
+    "application_notes": "Submit working demo and pitch before track deadline."
+  },
+  {
+    "name": "Solana RWA Hackathon",
+    "type": "hackathon",
+    "category": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "gaming"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$5K–$50K prizes",
+    "deadline": "Periodic",
+    "url": "https://colosseum.org/hackathon",
+    "eligibility": "Teams participating in Solana RWA Hackathon.",
+    "ecosystem_fit": "Vertical-focused Solana hackathon track.",
+    "application_notes": "Submit working demo and pitch before track deadline."
+  },
+  {
+    "name": "Solana Privacy Hackathon",
+    "type": "hackathon",
+    "category": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "gaming"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$5K–$50K prizes",
+    "deadline": "Periodic",
+    "url": "https://colosseum.org/hackathon",
+    "eligibility": "Teams participating in Solana Privacy Hackathon.",
+    "ecosystem_fit": "Vertical-focused Solana hackathon track.",
+    "application_notes": "Submit working demo and pitch before track deadline."
+  },
+  {
+    "name": "Solana Infrastructure Hackathon",
+    "type": "hackathon",
+    "category": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "gaming"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$5K–$50K prizes",
+    "deadline": "Periodic",
+    "url": "https://colosseum.org/hackathon",
+    "eligibility": "Teams participating in Solana Infrastructure Hackathon.",
+    "ecosystem_fit": "Vertical-focused Solana hackathon track.",
+    "application_notes": "Submit working demo and pitch before track deadline."
+  },
+  {
+    "name": "Solana Consumer Hackathon",
+    "type": "hackathon",
+    "category": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "gaming"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$5K–$50K prizes",
+    "deadline": "Periodic",
+    "url": "https://colosseum.org/hackathon",
+    "eligibility": "Teams participating in Solana Consumer Hackathon.",
+    "ecosystem_fit": "Vertical-focused Solana hackathon track.",
+    "application_notes": "Submit working demo and pitch before track deadline."
+  },
+  {
+    "name": "Solana Agent Hackathon",
+    "type": "hackathon",
+    "category": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "gaming"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$5K–$50K prizes",
+    "deadline": "Periodic",
+    "url": "https://colosseum.org/hackathon",
+    "eligibility": "Teams participating in Solana Agent Hackathon.",
+    "ecosystem_fit": "Vertical-focused Solana hackathon track.",
+    "application_notes": "Submit working demo and pitch before track deadline."
+  },
+  {
+    "name": "Solana x402 Hackathon",
+    "type": "hackathon",
+    "category": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "gaming"
+    ],
+    "stage": [
+      "pre-seed"
+    ],
+    "amount_range": "$5K–$50K prizes",
+    "deadline": "Periodic",
+    "url": "https://colosseum.org/hackathon",
+    "eligibility": "Teams participating in Solana x402 Hackathon.",
+    "ecosystem_fit": "Vertical-focused Solana hackathon track.",
+    "application_notes": "Submit working demo and pitch before track deadline."
+  },
+  {
+    "name": "Base Camp (Solana track)",
+    "type": "accelerator",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$50K–$250K",
+    "deadline": "Cohort-based",
+    "url": "https://solana.org/grants",
+    "eligibility": "Solana projects applying to Base Camp or cross-chain programs.",
+    "ecosystem_fit": "Cross-ecosystem programs with Solana builder participation.",
+    "application_notes": "Highlight Solana-specific architecture and traction."
+  },
+  {
+    "name": "Outlier Ventures (Solana track)",
+    "type": "accelerator",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$50K–$250K",
+    "deadline": "Cohort-based",
+    "url": "https://solana.org/grants",
+    "eligibility": "Solana projects applying to Outlier Ventures or cross-chain programs.",
+    "ecosystem_fit": "Cross-ecosystem programs with Solana builder participation.",
+    "application_notes": "Highlight Solana-specific architecture and traction."
+  },
+  {
+    "name": "Techstars Web3 (Solana track)",
+    "type": "accelerator",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$50K–$250K",
+    "deadline": "Cohort-based",
+    "url": "https://solana.org/grants",
+    "eligibility": "Solana projects applying to Techstars Web3 or cross-chain programs.",
+    "ecosystem_fit": "Cross-ecosystem programs with Solana builder participation.",
+    "application_notes": "Highlight Solana-specific architecture and traction."
+  },
+  {
+    "name": "Binance Incubation (Solana track)",
+    "type": "accelerator",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$50K–$250K",
+    "deadline": "Cohort-based",
+    "url": "https://solana.org/grants",
+    "eligibility": "Solana projects applying to Binance Incubation or cross-chain programs.",
+    "ecosystem_fit": "Cross-ecosystem programs with Solana builder participation.",
+    "application_notes": "Highlight Solana-specific architecture and traction."
+  },
+  {
+    "name": "Polygon Ventures (Solana track)",
+    "type": "accelerator",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$50K–$250K",
+    "deadline": "Cohort-based",
+    "url": "https://solana.org/grants",
+    "eligibility": "Solana projects applying to Polygon Ventures or cross-chain programs.",
+    "ecosystem_fit": "Cross-ecosystem programs with Solana builder participation.",
+    "application_notes": "Highlight Solana-specific architecture and traction."
+  },
+  {
+    "name": "Near Horizon (Solana track)",
+    "type": "accelerator",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$50K–$250K",
+    "deadline": "Cohort-based",
+    "url": "https://solana.org/grants",
+    "eligibility": "Solana projects applying to Near Horizon or cross-chain programs.",
+    "ecosystem_fit": "Cross-ecosystem programs with Solana builder participation.",
+    "application_notes": "Highlight Solana-specific architecture and traction."
+  },
+  {
+    "name": "Optimism RetroPGF (Solana track)",
+    "type": "accelerator",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$50K–$250K",
+    "deadline": "Cohort-based",
+    "url": "https://solana.org/grants",
+    "eligibility": "Solana projects applying to Optimism RetroPGF or cross-chain programs.",
+    "ecosystem_fit": "Cross-ecosystem programs with Solana builder participation.",
+    "application_notes": "Highlight Solana-specific architecture and traction."
+  },
+  {
+    "name": "Arbitrum Foundation (Solana track)",
+    "type": "accelerator",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$50K–$250K",
+    "deadline": "Cohort-based",
+    "url": "https://solana.org/grants",
+    "eligibility": "Solana projects applying to Arbitrum Foundation or cross-chain programs.",
+    "ecosystem_fit": "Cross-ecosystem programs with Solana builder participation.",
+    "application_notes": "Highlight Solana-specific architecture and traction."
+  },
+  {
+    "name": "Starknet Foundation (Solana track)",
+    "type": "accelerator",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$50K–$250K",
+    "deadline": "Cohort-based",
+    "url": "https://solana.org/grants",
+    "eligibility": "Solana projects applying to Starknet Foundation or cross-chain programs.",
+    "ecosystem_fit": "Cross-ecosystem programs with Solana builder participation.",
+    "application_notes": "Highlight Solana-specific architecture and traction."
+  },
+  {
+    "name": "Encode Club (Solana track)",
+    "type": "accelerator",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$50K–$250K",
+    "deadline": "Cohort-based",
+    "url": "https://solana.org/grants",
+    "eligibility": "Solana projects applying to Encode Club or cross-chain programs.",
+    "ecosystem_fit": "Cross-ecosystem programs with Solana builder participation.",
+    "application_notes": "Highlight Solana-specific architecture and traction."
+  },
+  {
+    "name": "Kernel Fellowship (Solana track)",
+    "type": "accelerator",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$50K–$250K",
+    "deadline": "Cohort-based",
+    "url": "https://solana.org/grants",
+    "eligibility": "Solana projects applying to Kernel Fellowship or cross-chain programs.",
+    "ecosystem_fit": "Cross-ecosystem programs with Solana builder participation.",
+    "application_notes": "Highlight Solana-specific architecture and traction."
+  },
+  {
+    "name": "Founders Factory (Solana track)",
+    "type": "accelerator",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$50K–$250K",
+    "deadline": "Cohort-based",
+    "url": "https://solana.org/grants",
+    "eligibility": "Solana projects applying to Founders Factory or cross-chain programs.",
+    "ecosystem_fit": "Cross-ecosystem programs with Solana builder participation.",
+    "application_notes": "Highlight Solana-specific architecture and traction."
+  },
+  {
+    "name": "Triton Startup Credits",
+    "type": "infrastructure",
+    "category": [
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Free tier + credits",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Startups needing Triton Solana infrastructure.",
+    "ecosystem_fit": "RPC, indexing, or validator infrastructure support.",
+    "application_notes": "Apply for Triton startup program with usage estimates."
+  },
+  {
+    "name": "GenesysGo Startup Credits",
+    "type": "infrastructure",
+    "category": [
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Free tier + credits",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Startups needing GenesysGo Solana infrastructure.",
+    "ecosystem_fit": "RPC, indexing, or validator infrastructure support.",
+    "application_notes": "Apply for GenesysGo startup program with usage estimates."
+  },
+  {
+    "name": "Alchemy Startup Credits",
+    "type": "infrastructure",
+    "category": [
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Free tier + credits",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Startups needing Alchemy Solana infrastructure.",
+    "ecosystem_fit": "RPC, indexing, or validator infrastructure support.",
+    "application_notes": "Apply for Alchemy startup program with usage estimates."
+  },
+  {
+    "name": "Chainstack Startup Credits",
+    "type": "infrastructure",
+    "category": [
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Free tier + credits",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Startups needing Chainstack Solana infrastructure.",
+    "ecosystem_fit": "RPC, indexing, or validator infrastructure support.",
+    "application_notes": "Apply for Chainstack startup program with usage estimates."
+  },
+  {
+    "name": "Ankr Startup Credits",
+    "type": "infrastructure",
+    "category": [
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Free tier + credits",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Startups needing Ankr Solana infrastructure.",
+    "ecosystem_fit": "RPC, indexing, or validator infrastructure support.",
+    "application_notes": "Apply for Ankr startup program with usage estimates."
+  },
+  {
+    "name": "Blockdaemon Startup Credits",
+    "type": "infrastructure",
+    "category": [
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Free tier + credits",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Startups needing Blockdaemon Solana infrastructure.",
+    "ecosystem_fit": "RPC, indexing, or validator infrastructure support.",
+    "application_notes": "Apply for Blockdaemon startup program with usage estimates."
+  },
+  {
+    "name": "Figment Startup Credits",
+    "type": "infrastructure",
+    "category": [
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Free tier + credits",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Startups needing Figment Solana infrastructure.",
+    "ecosystem_fit": "RPC, indexing, or validator infrastructure support.",
+    "application_notes": "Apply for Figment startup program with usage estimates."
+  },
+  {
+    "name": "Stakin Startup Credits",
+    "type": "infrastructure",
+    "category": [
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Free tier + credits",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Startups needing Stakin Solana infrastructure.",
+    "ecosystem_fit": "RPC, indexing, or validator infrastructure support.",
+    "application_notes": "Apply for Stakin startup program with usage estimates."
+  },
+  {
+    "name": "Everstake Startup Credits",
+    "type": "infrastructure",
+    "category": [
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Free tier + credits",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Startups needing Everstake Solana infrastructure.",
+    "ecosystem_fit": "RPC, indexing, or validator infrastructure support.",
+    "application_notes": "Apply for Everstake startup program with usage estimates."
+  },
+  {
+    "name": "P2P Startup Credits",
+    "type": "infrastructure",
+    "category": [
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Free tier + credits",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Startups needing P2P Solana infrastructure.",
+    "ecosystem_fit": "RPC, indexing, or validator infrastructure support.",
+    "application_notes": "Apply for P2P startup program with usage estimates."
+  },
+  {
+    "name": "Helius RPC Startup Credits",
+    "type": "infrastructure",
+    "category": [
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Free tier + credits",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Startups needing Helius RPC Solana infrastructure.",
+    "ecosystem_fit": "RPC, indexing, or validator infrastructure support.",
+    "application_notes": "Apply for Helius RPC startup program with usage estimates."
+  },
+  {
+    "name": "QuickNode RPC Startup Credits",
+    "type": "infrastructure",
+    "category": [
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Free tier + credits",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Startups needing QuickNode RPC Solana infrastructure.",
+    "ecosystem_fit": "RPC, indexing, or validator infrastructure support.",
+    "application_notes": "Apply for QuickNode RPC startup program with usage estimates."
+  },
+  {
+    "name": "Shyft Startup Credits",
+    "type": "infrastructure",
+    "category": [
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Free tier + credits",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Startups needing Shyft Solana infrastructure.",
+    "ecosystem_fit": "RPC, indexing, or validator infrastructure support.",
+    "application_notes": "Apply for Shyft startup program with usage estimates."
+  },
+  {
+    "name": "Solscan API Startup Credits",
+    "type": "infrastructure",
+    "category": [
+      "infrastructure"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Free tier + credits",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Startups needing Solscan API Solana infrastructure.",
+    "ecosystem_fit": "RPC, indexing, or validator infrastructure support.",
+    "application_notes": "Apply for Solscan API startup program with usage estimates."
+  },
+  {
+    "name": "Solana Foundation Wave Program",
+    "type": "grant",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$100K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Open to eligible Solana builders for Solana Foundation Wave Program.",
+    "ecosystem_fit": "Solana Foundation ecosystem program.",
+    "application_notes": "Apply via Solana Foundation with milestones and budget."
+  },
+  {
+    "name": "Solana Foundation Research Fund",
+    "type": "grant",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$100K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Open to eligible Solana builders for Solana Foundation Research Fund.",
+    "ecosystem_fit": "Solana Foundation ecosystem program.",
+    "application_notes": "Apply via Solana Foundation with milestones and budget."
+  },
+  {
+    "name": "Solana Foundation Audit Subsidy",
+    "type": "grant",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$100K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Open to eligible Solana builders for Solana Foundation Audit Subsidy.",
+    "ecosystem_fit": "Solana Foundation ecosystem program.",
+    "application_notes": "Apply via Solana Foundation with milestones and budget."
+  },
+  {
+    "name": "Solana Foundation Events Fund",
+    "type": "grant",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$100K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Open to eligible Solana builders for Solana Foundation Events Fund.",
+    "ecosystem_fit": "Solana Foundation ecosystem program.",
+    "application_notes": "Apply via Solana Foundation with milestones and budget."
+  },
+  {
+    "name": "Solana Foundation Community Fund",
+    "type": "grant",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "$5K–$100K",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Open to eligible Solana builders for Solana Foundation Community Fund.",
+    "ecosystem_fit": "Solana Foundation ecosystem program.",
+    "application_notes": "Apply via Solana Foundation with milestones and budget."
+  },
+  {
+    "name": "Solana Startup Shipment",
+    "type": "startup_support",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Varies",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Eligible Solana builders for Solana Startup Shipment.",
+    "ecosystem_fit": "Solana Foundation ecosystem support program.",
+    "application_notes": "Check official Solana Foundation announcements for current intake."
+  },
+  {
+    "name": "Solana Ecosystem Demo Day",
+    "type": "startup_support",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Varies",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Eligible Solana builders for Solana Ecosystem Demo Day.",
+    "ecosystem_fit": "Solana Foundation ecosystem support program.",
+    "application_notes": "Check official Solana Foundation announcements for current intake."
+  },
+  {
+    "name": "Solana Radar Fund",
+    "type": "startup_support",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Varies",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Eligible Solana builders for Solana Radar Fund.",
+    "ecosystem_fit": "Solana Foundation ecosystem support program.",
+    "application_notes": "Check official Solana Foundation announcements for current intake."
+  },
+  {
+    "name": "Solana University Program",
+    "type": "startup_support",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Varies",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Eligible Solana builders for Solana University Program.",
+    "ecosystem_fit": "Solana Foundation ecosystem support program.",
+    "application_notes": "Check official Solana Foundation announcements for current intake."
+  },
+  {
+    "name": "Solana Developer Bootcamp",
+    "type": "startup_support",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Varies",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Eligible Solana builders for Solana Developer Bootcamp.",
+    "ecosystem_fit": "Solana Foundation ecosystem support program.",
+    "application_notes": "Check official Solana Foundation announcements for current intake."
+  },
+  {
+    "name": "Solana Open Source Fund",
+    "type": "startup_support",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Varies",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Eligible Solana builders for Solana Open Source Fund.",
+    "ecosystem_fit": "Solana Foundation ecosystem support program.",
+    "application_notes": "Check official Solana Foundation announcements for current intake."
+  },
+  {
+    "name": "Solana Public Goods Fund",
+    "type": "startup_support",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Varies",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Eligible Solana builders for Solana Public Goods Fund.",
+    "ecosystem_fit": "Solana Foundation ecosystem support program.",
+    "application_notes": "Check official Solana Foundation announcements for current intake."
+  },
+  {
+    "name": "Solana Security Grants",
+    "type": "startup_support",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Varies",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Eligible Solana builders for Solana Security Grants.",
+    "ecosystem_fit": "Solana Foundation ecosystem support program.",
+    "application_notes": "Check official Solana Foundation announcements for current intake."
+  },
+  {
+    "name": "Solana Research Grants",
+    "type": "startup_support",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Varies",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Eligible Solana builders for Solana Research Grants.",
+    "ecosystem_fit": "Solana Foundation ecosystem support program.",
+    "application_notes": "Check official Solana Foundation announcements for current intake."
+  },
+  {
+    "name": "Solana Education Grants",
+    "type": "startup_support",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Varies",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Eligible Solana builders for Solana Education Grants.",
+    "ecosystem_fit": "Solana Foundation ecosystem support program.",
+    "application_notes": "Check official Solana Foundation announcements for current intake."
+  },
+  {
+    "name": "Solana Climate Grants",
+    "type": "startup_support",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Varies",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Eligible Solana builders for Solana Climate Grants.",
+    "ecosystem_fit": "Solana Foundation ecosystem support program.",
+    "application_notes": "Check official Solana Foundation announcements for current intake."
+  },
+  {
+    "name": "Solana Payments Grants",
+    "type": "startup_support",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Varies",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Eligible Solana builders for Solana Payments Grants.",
+    "ecosystem_fit": "Solana Foundation ecosystem support program.",
+    "application_notes": "Check official Solana Foundation announcements for current intake."
+  },
+  {
+    "name": "Solana Gaming Grants",
+    "type": "startup_support",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Varies",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Eligible Solana builders for Solana Gaming Grants.",
+    "ecosystem_fit": "Solana Foundation ecosystem support program.",
+    "application_notes": "Check official Solana Foundation announcements for current intake."
+  },
+  {
+    "name": "Solana NFT Grants",
+    "type": "startup_support",
+    "category": [
+      "infrastructure",
+      "consumer"
+    ],
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "amount_range": "Varies",
+    "deadline": "Rolling",
+    "url": "https://solana.org/grants",
+    "eligibility": "Eligible Solana builders for Solana NFT Grants.",
+    "ecosystem_fit": "Solana Foundation ecosystem support program.",
+    "application_notes": "Check official Solana Foundation announcements for current intake."
+  }
+]

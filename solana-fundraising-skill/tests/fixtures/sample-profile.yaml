@@ -1,0 +1,59 @@
+name: AgentFlow
+stage: seed
+sector:
+  - ai
+  - infrastructure
+location: San Francisco, CA
+team:
+  founders_full_time: true
+  technical_founder: true
+  domain_experience_years: 4
+  prior_crypto_experience: true
+  key_hires: 2
+  credible_advisors: false
+product:
+  status: beta
+  solana_native: true
+  demo_ready: true
+  open_source: true
+  audited_codebase: false
+traction:
+  monthly_active_users: 2400
+  monthly_revenue_usd: 8500
+  retention_rate: 0.35
+tokenomics:
+  has_token: true
+  team_allocation_pct: 18
+  investor_allocation_pct: 20
+  treasury_allocation_pct: 15
+  community_allocation_pct: 32
+  liquidity_allocation_pct: 10
+  vesting_months: 24
+  cliff_months: 6
+  utility_clear: true
+  liquidity_plan: true
+  treasury_multisig: true
+security:
+  audit_completed: false
+  audit_scheduled: true
+  bug_bounty: false
+  multisig_treasury: true
+market:
+  tam_usd: 5000000000
+  clear_wedge: true
+  competition_assessed: true
+  solana_timing_fit: true
+fundraising:
+  target_raise_usd: 3000000
+treasury:
+  balance_usd: 850000
+  monthly_burn_usd: 95000
+  monthly_revenue_usd: 8500
+  headcount: 8
+data_room:
+  documents:
+    - pitch_deck
+    - product_demo
+    - team_bios
+    - cap_table
+    - treasury_report

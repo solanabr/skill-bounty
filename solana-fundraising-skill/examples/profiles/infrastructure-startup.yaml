@@ -1,0 +1,53 @@
+name: ChainIndex
+stage: series-a
+sector:
+  - infrastructure
+location: New York, NY
+team:
+  founders_full_time: true
+  technical_founder: true
+  domain_experience_years: 10
+  prior_exits: true
+  key_hires: 12
+  credible_advisors: true
+product:
+  status: live
+  solana_native: true
+  demo_ready: true
+  open_source: false
+  audited_codebase: true
+traction:
+  monthly_revenue_usd: 280000
+  monthly_active_users: 320
+tokenomics:
+  has_token: false
+security:
+  audit_completed: true
+  bug_bounty: true
+  multisig_treasury: true
+  incident_response_plan: true
+market:
+  tam_usd: 15000000000
+  clear_wedge: true
+  competition_assessed: true
+  solana_timing_fit: true
+fundraising:
+  target_raise_usd: 12000000
+treasury:
+  balance_usd: 3200000
+  monthly_burn_usd: 220000
+  monthly_revenue_usd: 280000
+  headcount: 28
+data_room:
+  documents:
+    - pitch_deck
+    - financial_model
+    - cap_table
+    - product_demo
+    - metrics_dashboard
+    - team_bios
+    - audit_report
+    - treasury_report
+    - technical_architecture
+    - customer_references
+    - incorporation_docs

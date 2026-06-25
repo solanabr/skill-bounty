@@ -1,0 +1,61 @@
+name: FluxLend
+stage: seed
+sector:
+  - defi
+location: Global
+team:
+  founders_full_time: true
+  technical_founder: true
+  domain_experience_years: 6
+  prior_exits: true
+  key_hires: 4
+  credible_advisors: true
+product:
+  status: live
+  solana_native: true
+  demo_ready: true
+  audited_codebase: false
+traction:
+  tvl_usd: 4200000
+  monthly_revenue_usd: 42000
+  monthly_active_users: 8500
+tokenomics:
+  has_token: true
+  team_allocation_pct: 16
+  investor_allocation_pct: 22
+  treasury_allocation_pct: 18
+  community_allocation_pct: 28
+  liquidity_allocation_pct: 12
+  vesting_months: 36
+  cliff_months: 12
+  utility_clear: true
+  liquidity_plan: true
+  treasury_multisig: true
+  fee_revenue_model: true
+security:
+  audit_completed: false
+  audit_scheduled: true
+  multisig_treasury: true
+  bug_bounty: true
+market:
+  tam_usd: 80000000000
+  clear_wedge: true
+  competition_assessed: true
+  solana_timing_fit: true
+fundraising:
+  target_raise_usd: 5000000
+treasury:
+  balance_usd: 1200000
+  monthly_burn_usd: 110000
+  monthly_revenue_usd: 42000
+  headcount: 12
+data_room:
+  documents:
+    - pitch_deck
+    - product_demo
+    - metrics_dashboard
+    - cap_table
+    - financial_model
+    - team_bios
+    - treasury_report
+    - technical_architecture

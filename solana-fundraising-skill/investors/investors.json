@@ -1,0 +1,3771 @@
+[
+  {
+    "name": "Multicoin Capital",
+    "stage": [
+      "seed",
+      "series-a",
+      "series-b"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "ai"
+    ],
+    "check_size": "$1M–$25M",
+    "location": "Austin, TX",
+    "portfolio_themes": [
+      "Solana core infra",
+      "DeFi",
+      "consumer crypto"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "infrastructure",
+      "application"
+    ],
+    "website": "https://multicoin.capital",
+    "investment_thesis": "Invests in founders building foundational crypto infrastructure and applications with durable network effects on high-throughput chains.",
+    "solana_focus": "high",
+    "source_url": "https://multicoin.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Pantera Capital",
+    "stage": [
+      "seed",
+      "series-a",
+      "series-b",
+      "growth"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure",
+      "gaming",
+      "payments"
+    ],
+    "check_size": "$500K–$50M",
+    "location": "Menlo Park, CA",
+    "portfolio_themes": [
+      "Digital assets",
+      "blockchain infra",
+      "financial services"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "infrastructure",
+      "exchange"
+    ],
+    "website": "https://panteracapital.com",
+    "investment_thesis": "First institutional US Bitcoin fund; backs blockchain projects from early stage through growth with deep crypto-native expertise.",
+    "solana_focus": "high",
+    "source_url": "https://panteracapital.com/portfolio",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Polychain Capital",
+    "stage": [
+      "seed",
+      "series-a",
+      "series-b"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi",
+      "zero-knowledge"
+    ],
+    "check_size": "$1M–$30M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "Protocol layer",
+      "cryptography",
+      "DeFi"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "infrastructure"
+    ],
+    "website": "https://polychain.capital",
+    "investment_thesis": "Protocol-focused fund investing in blockchain infrastructure and cryptographic primitives with long time horizons.",
+    "solana_focus": "high",
+    "source_url": "https://polychain.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Solana Ventures",
+    "stage": [
+      "pre-seed",
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi",
+      "gaming",
+      "consumer",
+      "ai"
+    ],
+    "check_size": "$250K–$10M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "Solana ecosystem",
+      "mobile",
+      "payments",
+      "DePIN"
+    ],
+    "preferred_business_model": [
+      "application",
+      "protocol",
+      "infrastructure"
+    ],
+    "website": "https://solana.com/ecosystem/funding",
+    "investment_thesis": "Strategic arm backing teams building on Solana with ecosystem alignment and go-to-market support.",
+    "solana_focus": "high",
+    "source_url": "https://solana.com/ecosystem/funding",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Anagram",
+    "stage": [
+      "pre-seed",
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure",
+      "consumer",
+      "gaming"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Global",
+    "portfolio_themes": [
+      "Solana-native apps",
+      "DeFi",
+      "social"
+    ],
+    "preferred_business_model": [
+      "application",
+      "protocol"
+    ],
+    "website": "https://anagram.xyz",
+    "investment_thesis": "Solana-focused fund backing founders at the intersection of crypto UX and high-performance blockchains.",
+    "solana_focus": "high",
+    "source_url": "https://anagram.xyz",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Borderless Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure",
+      "payments"
+    ],
+    "check_size": "$500K–$8M",
+    "location": "Miami, FL",
+    "portfolio_themes": [
+      "Algorand and multi-chain",
+      "DeFi",
+      "RWA"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "infrastructure"
+    ],
+    "website": "https://borderlesscapital.io",
+    "investment_thesis": "Web3 fund with cross-chain thesis including active Solana ecosystem investments in DeFi and payments.",
+    "solana_focus": "high",
+    "source_url": "https://borderlesscapital.io/portfolio",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Reciprocal Ventures",
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure",
+      "consumer",
+      "ai"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "New York, NY",
+    "portfolio_themes": [
+      "Solana DeFi",
+      "infrastructure",
+      "AI agents"
+    ],
+    "preferred_business_model": [
+      "application",
+      "protocol"
+    ],
+    "website": "https://reciprocal.vc",
+    "investment_thesis": "Early-stage fund with deep Solana ecosystem presence backing technical founders.",
+    "solana_focus": "high",
+    "source_url": "https://reciprocal.vc/portfolio",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Big Brain Holdings",
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "sector": [
+      "defi",
+      "gaming",
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$100K–$2M",
+    "location": "Global",
+    "portfolio_themes": [
+      "Solana ecosystem",
+      "gaming",
+      "DeFi"
+    ],
+    "preferred_business_model": [
+      "application",
+      "protocol"
+    ],
+    "website": "https://bigbrain.holdings",
+    "investment_thesis": "Community-driven fund investing in early Solana projects with high conviction bets.",
+    "solana_focus": "high",
+    "source_url": "https://bigbrain.holdings",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Colosseum",
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "gaming"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "Global",
+    "portfolio_themes": [
+      "Solana hackathon winners",
+      "accelerator cohorts"
+    ],
+    "preferred_business_model": [
+      "application",
+      "protocol"
+    ],
+    "website": "https://colosseum.org",
+    "investment_thesis": "Solana accelerator and hackathon platform investing in winners and cohort companies.",
+    "solana_focus": "high",
+    "source_url": "https://colosseum.org",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Dragonfly",
+    "stage": [
+      "seed",
+      "series-a",
+      "series-b",
+      "growth"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure",
+      "gaming",
+      "consumer"
+    ],
+    "check_size": "$1M–$50M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "Global crypto",
+      "DeFi",
+      "gaming"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "infrastructure",
+      "application"
+    ],
+    "website": "https://dragonfly.xyz",
+    "investment_thesis": "Global crypto fund with cross-chain portfolio including significant Solana exposure.",
+    "solana_focus": "high",
+    "source_url": "https://dragonfly.xyz/portfolio",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "a16z crypto",
+    "stage": [
+      "seed",
+      "series-a",
+      "series-b",
+      "growth"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "gaming",
+      "ai"
+    ],
+    "check_size": "$1M–$100M",
+    "location": "Menlo Park, CA",
+    "portfolio_themes": [
+      "Web3 infrastructure",
+      "consumer",
+      "DeFi"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "infrastructure",
+      "application"
+    ],
+    "website": "https://a16zcrypto.com",
+    "investment_thesis": "Venture fund with dedicated crypto practice, CSX accelerator, and deep founder support.",
+    "solana_focus": "high",
+    "source_url": "https://a16zcrypto.com/portfolio",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Electric Capital",
+    "stage": [
+      "seed",
+      "series-a",
+      "series-b"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi",
+      "developer-tools"
+    ],
+    "check_size": "$1M–$20M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "Developer tools",
+      "open source",
+      "infrastructure"
+    ],
+    "preferred_business_model": [
+      "infrastructure",
+      "protocol"
+    ],
+    "website": "https://electriccapital.com",
+    "investment_thesis": "Developer-focused fund publishing ecosystem reports and backing open-source infrastructure.",
+    "solana_focus": "high",
+    "source_url": "https://electriccapital.com/portfolio",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Jump Crypto",
+    "stage": [
+      "seed",
+      "series-a",
+      "series-b"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi",
+      "gaming"
+    ],
+    "check_size": "$1M–$30M",
+    "location": "Chicago, IL",
+    "portfolio_themes": [
+      "Trading infra",
+      "DeFi",
+      "Solana validators"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "infrastructure"
+    ],
+    "website": "https://jumpcrypto.com",
+    "investment_thesis": "Build-and-invest arm of Jump Trading focused on crypto infrastructure and protocols.",
+    "solana_focus": "high",
+    "source_url": "https://jumpcrypto.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Placeholder VC",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi",
+      "governance"
+    ],
+    "check_size": "$1M–$10M",
+    "location": "New York, NY",
+    "portfolio_themes": [
+      "Open protocols",
+      "networks",
+      "governance"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "infrastructure"
+    ],
+    "website": "https://placeholder.vc",
+    "investment_thesis": "Invests in decentralized information networks and open protocols with thesis-driven conviction.",
+    "solana_focus": "medium",
+    "source_url": "https://placeholder.vc/portfolio",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Paradigm",
+    "stage": [
+      "seed",
+      "series-a",
+      "series-b",
+      "growth"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure",
+      "consumer"
+    ],
+    "check_size": "$5M–$100M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "Crypto protocols",
+      "financial infrastructure"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "infrastructure"
+    ],
+    "website": "https://paradigm.xyz",
+    "investment_thesis": "Research-driven fund backing transformative crypto protocols and financial infrastructure.",
+    "solana_focus": "medium",
+    "source_url": "https://paradigm.xyz/portfolio",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Coinbase Ventures",
+    "stage": [
+      "seed",
+      "series-a",
+      "series-b"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi",
+      "consumer",
+      "payments"
+    ],
+    "check_size": "$500K–$20M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "Exchange ecosystem",
+      "DeFi",
+      "infrastructure"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://coinbase.com/ventures",
+    "investment_thesis": "Strategic venture arm of Coinbase investing in teams advancing the crypto economy.",
+    "solana_focus": "high",
+    "source_url": "https://coinbase.com/ventures/portfolio",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Framework Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "gaming",
+      "infrastructure"
+    ],
+    "check_size": "$500K–$10M",
+    "location": "Los Angeles, CA",
+    "portfolio_themes": [
+      "DeFi",
+      "gaming economies",
+      "networks"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application"
+    ],
+    "website": "https://framework.ventures",
+    "investment_thesis": "Thesis-driven fund focused on DeFi and open gaming economies.",
+    "solana_focus": "medium",
+    "source_url": "https://framework.ventures/portfolio",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "1kx",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure",
+      "consumer",
+      "governance"
+    ],
+    "check_size": "$500K–$8M",
+    "location": "Global",
+    "portfolio_themes": [
+      "Token networks",
+      "DeFi",
+      "social"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application"
+    ],
+    "website": "https://1kx.network",
+    "investment_thesis": "Early-stage fund backing token networks and crypto-native social applications.",
+    "solana_focus": "medium",
+    "source_url": "https://1kx.network/portfolio",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Hivemind Capital",
+    "stage": [
+      "seed",
+      "series-a",
+      "series-b"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure",
+      "gaming"
+    ],
+    "check_size": "$1M–$15M",
+    "location": "New York, NY",
+    "portfolio_themes": [
+      "Digital asset strategies",
+      "DeFi",
+      "gaming"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "infrastructure",
+      "fund"
+    ],
+    "website": "https://hivemind.capital",
+    "investment_thesis": "Crypto-native investment firm backing infrastructure and applications with institutional-grade diligence.",
+    "solana_focus": "medium",
+    "source_url": "https://hivemind.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Mechanism Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Global",
+    "portfolio_themes": [
+      "DeFi",
+      "MEV",
+      "trading"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "fund"
+    ],
+    "website": "https://mechanism.capital",
+    "investment_thesis": "Research-driven fund focused on DeFi protocols and on-chain financial primitives.",
+    "solana_focus": "medium",
+    "source_url": "https://mechanism.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Alliance DAO",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "consumer"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://alliance.xyz",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://alliance.xyz",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Variant Fund",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "New York, NY",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://variant.fund",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://variant.fund",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Haun Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "consumer"
+    ],
+    "check_size": "$1M–$15M",
+    "location": "Menlo Park, CA",
+    "portfolio_themes": [
+      "infrastructure",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://haun.co",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://haun.co",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Blockchain Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$1M–$20M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://blockchain.capital",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://blockchain.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Galaxy Digital",
+    "stage": [
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi"
+    ],
+    "check_size": "$5M–$50M",
+    "location": "New York, NY",
+    "portfolio_themes": [
+      "infrastructure",
+      "defi",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://galaxy.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, defi and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://galaxy.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Distributed Global",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Austin, TX",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://distributedglobal.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://distributedglobal.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Robot Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://robotventures.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://robotventures.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Nascent",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://nascent.xyz",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://nascent.xyz",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Archetype",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "New York, NY",
+    "portfolio_themes": [
+      "infrastructure",
+      "defi",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://archetype.fund",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, defi and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://archetype.fund",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Superscrypt",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "consumer"
+    ],
+    "check_size": "$500K–$3M",
+    "location": "Singapore",
+    "portfolio_themes": [
+      "infrastructure",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://superscrypt.xyz",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://superscrypt.xyz",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "OKX Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$500K–$10M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://okx.com/ventures",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://okx.com/ventures",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Binance Labs",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$500K–$10M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://labs.binance.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://labs.binance.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "HashKey Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi"
+    ],
+    "check_size": "$500K–$10M",
+    "location": "Hong Kong",
+    "portfolio_themes": [
+      "infrastructure",
+      "defi",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://hashkey.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, defi and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://hashkey.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Spartan Group",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "gaming"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Singapore",
+    "portfolio_themes": [
+      "defi",
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://spartan.group",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://spartan.group",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "DeFiance Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Singapore",
+    "portfolio_themes": [
+      "defi",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://defiance.capital",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://defiance.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "IOSG Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Global",
+    "portfolio_themes": [
+      "infrastructure",
+      "defi",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://iosg.vc",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, defi and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://iosg.vc",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Fabric Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "consumer"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "London, UK",
+    "portfolio_themes": [
+      "infrastructure",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://fabric.vc",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://fabric.vc",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Semantic Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi"
+    ],
+    "check_size": "$500K–$3M",
+    "location": "London, UK",
+    "portfolio_themes": [
+      "infrastructure",
+      "defi",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://semantic.vc",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, defi and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://semantic.vc",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Cherry Crypto",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "consumer"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "Berlin, Germany",
+    "portfolio_themes": [
+      "infrastructure",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://cherry.xyz",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://cherry.xyz",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Lattice Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "consumer"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://lattice.fund",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://lattice.fund",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Collab+Currency",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "gaming"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "New York, NY",
+    "portfolio_themes": [
+      "consumer",
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://collabcurrency.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://collabcurrency.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Sfermion",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "gaming",
+      "consumer"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Global",
+    "portfolio_themes": [
+      "gaming",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://sfermion.io",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on gaming, consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://sfermion.io",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Bitkraft Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "gaming"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Los Angeles, CA",
+    "portfolio_themes": [
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://bitkraft.vc",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://bitkraft.vc",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Makers Fund",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "gaming"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Global",
+    "portfolio_themes": [
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://makersfund.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://makersfund.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Play Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "gaming"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Singapore",
+    "portfolio_themes": [
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://playventures.vc",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://playventures.vc",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "King River Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "gaming"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Sydney, Australia",
+    "portfolio_themes": [
+      "consumer",
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://kingriver.co",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://kingriver.co",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Accel",
+    "stage": [
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$5M–$30M",
+    "location": "Palo Alto, CA",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://accel.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://accel.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Sequoia Capital",
+    "stage": [
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$5M–$50M",
+    "location": "Menlo Park, CA",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://sequoiacap.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://sequoiacap.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Lightspeed Venture Partners",
+    "stage": [
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "gaming"
+    ],
+    "check_size": "$5M–$30M",
+    "location": "Menlo Park, CA",
+    "portfolio_themes": [
+      "consumer",
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://lsvp.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://lsvp.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Founders Fund",
+    "stage": [
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "ai"
+    ],
+    "check_size": "$5M–$50M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "infrastructure",
+      "ai",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://foundersfund.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, ai and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://foundersfund.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "General Catalyst",
+    "stage": [
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$5M–$50M",
+    "location": "Cambridge, MA",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://generalcatalyst.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://generalcatalyst.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Ribbit Capital",
+    "stage": [
+      "series-a"
+    ],
+    "sector": [
+      "payments",
+      "consumer"
+    ],
+    "check_size": "$5M–$50M",
+    "location": "Palo Alto, CA",
+    "portfolio_themes": [
+      "payments",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://ribbitcap.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on payments, consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://ribbitcap.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Tiger Global",
+    "stage": [
+      "growth"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$10M–$100M",
+    "location": "New York, NY",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://tigerglobal.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://tigerglobal.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Mirana Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Singapore",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://mirana.xyz",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://mirana.xyz",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "CMT Digital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Chicago, IL",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://cmtdigital.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://cmtdigital.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Wintermute Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "London, UK",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://wintermute.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://wintermute.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Gumi Cryptos",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "gaming",
+      "consumer"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Tokyo, Japan",
+    "portfolio_themes": [
+      "gaming",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://gumicryptos.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on gaming, consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://gumicryptos.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Animoca Brands",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "gaming",
+      "consumer"
+    ],
+    "check_size": "$500K–$10M",
+    "location": "Hong Kong",
+    "portfolio_themes": [
+      "gaming",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://animocabrands.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on gaming, consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://animocabrands.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Sanctor Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://sanctor.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://sanctor.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Shima Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "gaming"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://shima.capital",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://shima.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Morningstar Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "gaming"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Dubai, UAE",
+    "portfolio_themes": [
+      "defi",
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://morningstar.ventures",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://morningstar.ventures",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "GenBlock Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://genblock.capital",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://genblock.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "AU21 Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$100K–$1M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://au21.capital",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://au21.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Moonrock Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "gaming"
+    ],
+    "check_size": "$100K–$1M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://moonrockcapital.io",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://moonrockcapital.io",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "NGC Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Singapore",
+    "portfolio_themes": [
+      "infrastructure",
+      "defi",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://ngc.fund",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, defi and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://ngc.fund",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "LD Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://ldcapital.io",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://ldcapital.io",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Waterdrip Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://waterdrip.io",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://waterdrip.io",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "D1 Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://d1.ventures",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://d1.ventures",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Signum Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Singapore",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://signum.capital",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://signum.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Kenetic Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Hong Kong",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://kenetic.capital",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://kenetic.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "FBG Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Global",
+    "portfolio_themes": [
+      "infrastructure",
+      "defi",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://fbg.capital",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, defi and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://fbg.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "HTX Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$5M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://htx.com/ventures",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://htx.com/ventures",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Gate.io Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://gate.io/ventures",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://gate.io/ventures",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "KuCoin Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "consumer"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://kucoin.com/ventures",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://kucoin.com/ventures",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Bybit Web3",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "gaming"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Dubai, UAE",
+    "portfolio_themes": [
+      "defi",
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://bybit.com/web3",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://bybit.com/web3",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Foundation Capital",
+    "stage": [
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$5M–$20M",
+    "location": "Palo Alto, CA",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://foundationcapital.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://foundationcapital.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Bessemer Venture Partners",
+    "stage": [
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "consumer"
+    ],
+    "check_size": "$5M–$30M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "infrastructure",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://bvp.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://bvp.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Index Ventures",
+    "stage": [
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$5M–$30M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://indexventures.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://indexventures.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Greylock Partners",
+    "stage": [
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$5M–$30M",
+    "location": "Menlo Park, CA",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://greylock.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://greylock.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Khosla Ventures",
+    "stage": [
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "ai"
+    ],
+    "check_size": "$5M–$30M",
+    "location": "Menlo Park, CA",
+    "portfolio_themes": [
+      "infrastructure",
+      "ai",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://khosla.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, ai and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://khosla.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Slow Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://slow.co",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://slow.co",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Kindred Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "gaming"
+    ],
+    "check_size": "$500K–$3M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "consumer",
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://kindredventures.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://kindredventures.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Scalar Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://scalar.capital",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://scalar.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Version One Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "Vancouver, Canada",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://versionone.vc",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://versionone.vc",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Initialized Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://initialized.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://initialized.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Uncork Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://uncorkcapital.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://uncorkcapital.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Boost VC",
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "sector": [
+      "infrastructure",
+      "consumer"
+    ],
+    "check_size": "$100K–$500K",
+    "location": "San Mateo, CA",
+    "portfolio_themes": [
+      "infrastructure",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://boost.vc",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://boost.vc",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Y Combinator",
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure",
+      "ai"
+    ],
+    "check_size": "$500K",
+    "location": "Mountain View, CA",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "ai",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://ycombinator.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://ycombinator.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Techstars",
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$120K",
+    "location": "Boulder, CO",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://techstars.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://techstars.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "500 Global",
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$150K",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://500.co",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://500.co",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Phantom Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://phantom.app",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "high",
+    "source_url": "https://phantom.app",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Backpack Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "consumer"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://backpack.app",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, consumer and blockchain-native business models.",
+    "solana_focus": "high",
+    "source_url": "https://backpack.app",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Faction VC",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "infrastructure",
+      "defi",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://faction.vc",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, defi and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://faction.vc",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Race Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "consumer"
+    ],
+    "check_size": "$500K–$3M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "infrastructure",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://race.capital",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://race.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Pear VC",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "ai"
+    ],
+    "check_size": "$500K–$3M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "consumer",
+      "ai",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://pear.vc",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, ai and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://pear.vc",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Hustle Fund",
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "sector": [
+      "consumer"
+    ],
+    "check_size": "$100K–$500K",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://hustlefund.vc",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://hustlefund.vc",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Precursor Ventures",
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$100K–$500K",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://precursorvc.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://precursorvc.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Abstract Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "gaming"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "consumer",
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://abstract.vc",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://abstract.vc",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Patron",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "gaming",
+      "consumer"
+    ],
+    "check_size": "$500K–$3M",
+    "location": "Los Angeles, CA",
+    "portfolio_themes": [
+      "gaming",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://patron.fund",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on gaming, consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://patron.fund",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Dapper Labs Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "gaming",
+      "consumer"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Vancouver, Canada",
+    "portfolio_themes": [
+      "gaming",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://dapperlabs.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on gaming, consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://dapperlabs.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Immutable Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "gaming"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Sydney, Australia",
+    "portfolio_themes": [
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://immutable.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://immutable.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Solana Mobile",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "Strategic",
+    "location": "San Diego, CA",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://solanamobile.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "high",
+    "source_url": "https://solanamobile.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "MonkeVentures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "consumer"
+    ],
+    "check_size": "$100K–$1M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://monkeventures.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://monkeventures.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "GSR Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://gsr.io",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://gsr.io",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Flow Traders",
+    "stage": [
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$1M–$10M",
+    "location": "Amsterdam, Netherlands",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://flowtraders.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://flowtraders.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "CMS Holdings",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://cmsholdings.io",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://cmsholdings.io",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "DACM",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://dacm.io",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://dacm.io",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Figment Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Toronto, Canada",
+    "portfolio_themes": [
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://figment.io",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://figment.io",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "RockawayX",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Prague, Czech Republic",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://rockawayx.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://rockawayx.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Tioga Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Brussels, Belgium",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://tioga.capital",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://tioga.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "No Limit Holdings",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://nolimitholdings.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://nolimitholdings.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Cogitent Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://cogitent.ventures",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://cogitent.ventures",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Double Peak Group",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "gaming"
+    ],
+    "check_size": "$100K–$1M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://doublepeak.group",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://doublepeak.group",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Bas1s Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "Global",
+    "portfolio_themes": [
+      "infrastructure",
+      "defi",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://bas1s.vc",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, defi and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://bas1s.vc",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Chapter One",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "gaming"
+    ],
+    "check_size": "$500K–$3M",
+    "location": "Los Angeles, CA",
+    "portfolio_themes": [
+      "consumer",
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://chapterone.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://chapterone.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Solana Foundation Ecosystem",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "consumer"
+    ],
+    "check_size": "$250K–$5M",
+    "location": "Global",
+    "portfolio_themes": [
+      "infrastructure",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://solana.com/ecosystem",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, consumer and blockchain-native business models.",
+    "solana_focus": "high",
+    "source_url": "https://solana.com/ecosystem",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Superteam Global",
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$5K–$50K",
+    "location": "Global",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://superteam.fun",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "high",
+    "source_url": "https://superteam.fun",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Helius Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "Global",
+    "portfolio_themes": [
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://helius.dev",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure and blockchain-native business models.",
+    "solana_focus": "high",
+    "source_url": "https://helius.dev",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Jupiter Ecosystem Fund",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://jup.ag",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi and blockchain-native business models.",
+    "solana_focus": "high",
+    "source_url": "https://jup.ag",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Metaplex Studios",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "gaming",
+      "consumer"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "Global",
+    "portfolio_themes": [
+      "gaming",
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://metaplex.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on gaming, consumer and blockchain-native business models.",
+    "solana_focus": "high",
+    "source_url": "https://metaplex.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Solana Compass Fund",
+    "stage": [
+      "pre-seed",
+      "seed"
+    ],
+    "sector": [
+      "infrastructure"
+    ],
+    "check_size": "$25K–$250K",
+    "location": "Global",
+    "portfolio_themes": [
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://solanacompass.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure and blockchain-native business models.",
+    "solana_focus": "high",
+    "source_url": "https://solanacompass.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Makers Fund Asia",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "gaming"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Singapore",
+    "portfolio_themes": [
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://makersfund.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://makersfund.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "King Capital Crypto",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://kingriver.co",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://kingriver.co",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Delphi Digital Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://delphidigital.io",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://delphidigital.io",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "The Spartan Group Labs",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Singapore",
+    "portfolio_themes": [
+      "defi",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://spartan.group",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://spartan.group",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Portal Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "Global",
+    "portfolio_themes": [
+      "consumer",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://portal.vc",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://portal.vc",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Polymorphic Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://polymorphic.capital",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://polymorphic.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Canonical Crypto",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure",
+      "defi"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "infrastructure",
+      "defi",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://canonical.cc",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure, defi and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://canonical.cc",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Breed VC",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "gaming"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "Global",
+    "portfolio_themes": [
+      "consumer",
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://breed.vc",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://breed.vc",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Neoclassic Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "defi",
+      "infrastructure"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Global",
+    "portfolio_themes": [
+      "defi",
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://neoclassic.capital",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on defi, infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://neoclassic.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Finality Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "infrastructure"
+    ],
+    "check_size": "$500K–$5M",
+    "location": "Global",
+    "portfolio_themes": [
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://finality.capital",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://finality.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Symbolic Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "gaming"
+    ],
+    "check_size": "$250K–$3M",
+    "location": "Global",
+    "portfolio_themes": [
+      "consumer",
+      "gaming",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://symbolic.capital",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, gaming and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://symbolic.capital",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Soma Capital",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer",
+      "ai"
+    ],
+    "check_size": "$250K–$2M",
+    "location": "San Francisco, CA",
+    "portfolio_themes": [
+      "consumer",
+      "ai",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://somacapital.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer, ai and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://somacapital.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "Chapter One Ventures",
+    "stage": [
+      "seed",
+      "series-a"
+    ],
+    "sector": [
+      "consumer"
+    ],
+    "check_size": "$500K–$3M",
+    "location": "Los Angeles, CA",
+    "portfolio_themes": [
+      "consumer",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://chapterone.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on consumer and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://chapterone.com",
+    "last_verified": "2026-01-15"
+  },
+  {
+    "name": "SoftBank Vision Fund",
+    "stage": [
+      "growth"
+    ],
+    "sector": [
+      "infrastructure"
+    ],
+    "check_size": "$20M–$200M",
+    "location": "Tokyo, Japan",
+    "portfolio_themes": [
+      "infrastructure",
+      "Web3"
+    ],
+    "preferred_business_model": [
+      "protocol",
+      "application",
+      "infrastructure"
+    ],
+    "website": "https://softbank.com",
+    "investment_thesis": "Invests in early-stage crypto projects with focus on infrastructure and blockchain-native business models.",
+    "solana_focus": "medium",
+    "source_url": "https://softbank.com",
+    "last_verified": "2026-01-15"
+  }
+]

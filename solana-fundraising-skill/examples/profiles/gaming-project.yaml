@@ -1,0 +1,57 @@
+name: NeonArena
+stage: seed
+sector:
+  - gaming
+  - consumer
+location: Los Angeles, CA
+team:
+  founders_full_time: true
+  technical_founder: true
+  domain_experience_years: 8
+  prior_crypto_experience: true
+  key_hires: 6
+  credible_advisors: true
+product:
+  status: live
+  solana_native: true
+  demo_ready: true
+traction:
+  monthly_active_users: 18000
+  monthly_revenue_usd: 65000
+  retention_rate: 0.28
+tokenomics:
+  has_token: true
+  team_allocation_pct: 20
+  investor_allocation_pct: 18
+  treasury_allocation_pct: 12
+  community_allocation_pct: 35
+  liquidity_allocation_pct: 8
+  vesting_months: 24
+  cliff_months: 6
+  utility_clear: true
+  liquidity_plan: false
+  treasury_multisig: true
+security:
+  audit_completed: true
+  bug_bounty: true
+  multisig_treasury: true
+market:
+  tam_usd: 120000000000
+  clear_wedge: true
+  competition_assessed: true
+  solana_timing_fit: true
+fundraising:
+  target_raise_usd: 4000000
+treasury:
+  balance_usd: 650000
+  monthly_burn_usd: 130000
+  monthly_revenue_usd: 65000
+  headcount: 15
+data_room:
+  documents:
+    - pitch_deck
+    - product_demo
+    - metrics_dashboard
+    - team_bios
+    - audit_report
+    - cap_table

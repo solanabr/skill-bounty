@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GrantRecord",
+  "type": "object",
+  "required": [
+    "name",
+    "type",
+    "category",
+    "stage",
+    "amount_range",
+    "deadline",
+    "url",
+    "eligibility",
+    "ecosystem_fit",
+    "application_notes"
+  ],
+  "properties": {
+    "name": { "type": "string" },
+    "type": {
+      "type": "string",
+      "enum": [
+        "grant",
+        "accelerator",
+        "hackathon",
+        "developer_program",
+        "infrastructure",
+        "startup_support"
+      ]
+    },
+    "category": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "stage": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "amount_range": { "type": "string" },
+    "deadline": { "type": "string" },
+    "url": { "type": "string", "format": "uri" },
+    "eligibility": { "type": "string", "minLength": 10 },
+    "ecosystem_fit": { "type": "string", "minLength": 10 },
+    "application_notes": { "type": "string", "minLength": 10 }
+  },
+  "additionalProperties": false
+}
