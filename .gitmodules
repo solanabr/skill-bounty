@@ -1,0 +1,3 @@
+[submodule \"mintoscope\"]
+	path = mintoscope
+	url = https://github.com/Cassxbt/mintoscope.git
