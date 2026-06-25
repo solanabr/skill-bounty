@@ -43,12 +43,60 @@ All skill content is derived directly from `@pipeit/core` v0.2.7 TypeScript type
 definitions and README — not from training data. Every method name, interface field,
 and constant is verified against the published package.
 
-### Install
+---
+
+## Installation
+
+### Option 1 — npx (recommended)
+
+Run the interactive installer without adding a dependency to your project:
 
 ```bash
-git clone https://github.com/ahmadou5/pipeit-skill
-cd pipeit-skill
-./install.sh
+npx pipeit-skill
 ```
+
+The installer will:
+
+- Ask whether to install globally (`~/.claude/skills/`) or into the current project (`./.claude/skills/`)
+- Register the skill in your `CLAUDE.md` automatically
+- Print next steps
+
+### Option 2 — Install globally via npm
+
+```bash
+npm install -g pipeit-skill
+pipeit-skill
+```
+
+Run `pipeit-skill` once after installing to trigger the setup wizard.
+
+### Option 3 — Into the Solana AI Kit (git submodule)
+
+```bash
+cd your-solana-ai-kit
+git submodule add https://github.com/ahmadou5/pipeit-skill .claude/skills/pipeit
+```
+
+Then reference it in your root `CLAUDE.md`:
+
+```markdown
+## Skills
+
+- `.claude/skills/pipeit/skill/SKILL.md` — @pipeit/core transaction building
+```
+
+---
+
+## Manual CLAUDE.md registration
+
+If you skipped the installer or are managing `CLAUDE.md` yourself, add this entry:
+
+```markdown
+## Skills
+
+- `~/.claude/skills/pipeit-skill/skill/SKILL.md` — @pipeit/core transaction building
+```
+
+Adjust the path to match where the skill was installed.
 
 MIT licensed.
