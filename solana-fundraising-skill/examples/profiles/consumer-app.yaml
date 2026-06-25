@@ -1,0 +1,42 @@
+name: PayFlow
+stage: pre-seed
+sector:
+  - consumer
+  - payments
+location: Miami, FL
+team:
+  founders_full_time: true
+  technical_founder: false
+  domain_experience_years: 3
+  prior_crypto_experience: true
+  key_hires: 1
+product:
+  status: alpha
+  solana_native: true
+  demo_ready: true
+traction:
+  monthly_active_users: 450
+  monthly_revenue_usd: 1200
+  retention_rate: 0.22
+tokenomics:
+  has_token: false
+security:
+  audit_completed: false
+  multisig_treasury: true
+market:
+  tam_usd: 20000000000
+  clear_wedge: true
+  competition_assessed: false
+  solana_timing_fit: true
+fundraising:
+  target_raise_usd: 750000
+treasury:
+  balance_usd: 180000
+  monthly_burn_usd: 35000
+  monthly_revenue_usd: 1200
+  headcount: 4
+data_room:
+  documents:
+    - pitch_deck
+    - product_demo
+    - team_bios

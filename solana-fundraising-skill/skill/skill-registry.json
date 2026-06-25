@@ -1,0 +1,20 @@
+{
+  "name": "solana-fundraising",
+  "version": "1.0.0",
+  "description": "AI fundraising copilot for Solana founders — readiness scoring, investor matching, tokenomics, diligence, outreach, grants, data room, runway, strategy.",
+  "type": "gtm",
+  "install_path": "skills/solana-fundraising",
+  "commands": [
+    "fundraise-prepare",
+    "investor-match",
+    "tokenomics-review",
+    "diligence-check",
+    "investor-email",
+    "grant-match",
+    "data-room",
+    "runway-report",
+    "raise-strategy"
+  ],
+  "requires_python": true,
+  "data_files": ["investors/investors.json", "grants/grants.json"]
+}

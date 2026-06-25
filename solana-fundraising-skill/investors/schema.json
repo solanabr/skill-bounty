@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "InvestorRecord",
+  "type": "object",
+  "required": [
+    "name",
+    "stage",
+    "sector",
+    "check_size",
+    "location",
+    "portfolio_themes",
+    "preferred_business_model",
+    "website",
+    "investment_thesis",
+    "solana_focus",
+    "last_verified",
+    "source_url"
+  ],
+  "properties": {
+    "name": { "type": "string" },
+    "stage": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "sector": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "check_size": { "type": "string" },
+    "location": { "type": "string" },
+    "portfolio_themes": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "preferred_business_model": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "website": { "type": "string", "format": "uri" },
+    "investment_thesis": { "type": "string", "minLength": 20 },
+    "solana_focus": {
+      "type": "string",
+      "enum": ["high", "medium", "low"]
+    },
+    "last_verified": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "source_url": { "type": "string", "format": "uri" }
+  },
+  "additionalProperties": false
+}
