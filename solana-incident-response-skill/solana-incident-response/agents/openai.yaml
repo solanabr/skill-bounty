@@ -1,0 +1,4 @@
+interface:
+  display_name: "Solana Incident Response"
+  short_description: "Triage Solana protocol incidents fast"
+  default_prompt: "Use $solana-incident-response to triage a suspected Solana protocol exploit and draft the response brief."
