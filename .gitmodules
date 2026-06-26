@@ -1,0 +1,3 @@
+[submodule "solana-program-upgrade-skill"]
+	path = solana-program-upgrade-skill
+	url = https://github.com/mitgajera/solana-program-upgrade-skill.git
