@@ -1,0 +1,3 @@
+[submodule "solana-jito-skill"]
+	path = solana-jito-skill
+	url = https://github.com/cybergod-duck/solana-jito-skill.git
