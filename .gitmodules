@@ -1,0 +1,3 @@
+[submodule "skills/solana-tx-reliability-skill"]
+	path = skills/solana-tx-reliability-skill
+	url = https://github.com/pconopca/solana-tx-reliability-skill.git
