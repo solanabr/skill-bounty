@@ -1,0 +1,3 @@
+[submodule "skills/solana-oracle-skill"]
+	path = skills/solana-oracle-skill
+	url = https://github.com/Yasin9494/solana-oracle-skill.git
