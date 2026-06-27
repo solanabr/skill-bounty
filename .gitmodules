@@ -1,0 +1,3 @@
+[submodule "skills/solana-proof-pack-skill"]
+	path = skills/solana-proof-pack-skill
+	url = https://github.com/Harshaaaaaaaa/solana-proof-pack-skill.git
