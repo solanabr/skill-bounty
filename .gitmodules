@@ -1,0 +1,3 @@
+[submodule "skills/solana-percolator-skill"]
+	path = skills/solana-percolator-skill
+	url = https://github.com/max-de-bug/solana-percolator-skill.git
