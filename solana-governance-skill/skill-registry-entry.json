@@ -1,0 +1,22 @@
+{
+  "id": "solana-governance",
+  "name": "Solana Governance (SPL Governance / Realms)",
+  "type": "skill",
+  "domain": "solana-infra",
+  "description": "Author simulate-gated DAO proposals, decode and risk-review any proposal before a vote, operate treasuries safely, and configure voting + voter-weight (VSR) plugins on SPL Governance / Realms.",
+  "source": "https://github.com/TomazMPP/solana-governance-skill",
+  "install": {
+    "method": "submodule",
+    "command": "git submodule add https://github.com/TomazMPP/solana-governance-skill .claude/skills/ext/solana-governance",
+    "env": []
+  },
+  "license": "MIT",
+  "maintainer": "solana-governance-skill contributors",
+  "signal": {
+    "stars": 0,
+    "last_commit": "2026-06-19",
+    "reputability": "individual"
+  },
+  "default_installed": false,
+  "safety": "clean"
+}
