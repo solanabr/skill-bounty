@@ -1,0 +1,4 @@
+interface:
+  display_name: "Solana Token Launch Safety"
+  short_description: "Guide agents through safe SPL Token and Token-2022 launches."
+  default_prompt: "Use this skill to plan, audit, and verify a Solana SPL Token or Token-2022 launch before mainnet."

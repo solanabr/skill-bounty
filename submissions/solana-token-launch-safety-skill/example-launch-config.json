@@ -1,0 +1,31 @@
+{
+  "token_program": "token-2022",
+  "decimals": 6,
+  "supply": {
+    "fixed": true,
+    "cap": "1000000000"
+  },
+  "extensions": ["metadata_pointer", "transfer_fee"],
+  "authorities": {
+    "mint_authority": "multisig",
+    "freeze_authority": "none",
+    "update_authority": "multisig",
+    "revoke_plan": "revoke mint authority after final allocation mint"
+  },
+  "metadata": {
+    "name": "Example Token",
+    "symbol": "EXMPL",
+    "uri": "https://example.com/token.json",
+    "immutable": true
+  },
+  "liquidity": {
+    "venue": "orca",
+    "lock_or_burn_plan": "LP custody documented in launch report",
+    "price_bounds": "initial range and slippage assumptions documented"
+  },
+  "ops": {
+    "wallet_compatibility_plan": "Phantom, Solflare, Backpack, explorer, and DEX smoke tests",
+    "devnet_rehearsal": true,
+    "incident_plan": "monitoring owner and public incident comms prepared"
+  }
+}
