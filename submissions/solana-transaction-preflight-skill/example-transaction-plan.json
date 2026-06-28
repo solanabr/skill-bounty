@@ -1,0 +1,32 @@
+{
+  "cluster": "mainnet-beta",
+  "purpose": "add Orca liquidity",
+  "simulation": {
+    "performed": true,
+    "slot": 341234567,
+    "err": null,
+    "logs_reviewed": true,
+    "account_diffs_reviewed": true
+  },
+  "signers": {
+    "expected": ["treasury-multisig"],
+    "unexpected_allowed": false,
+    "hardware_or_multisig": true
+  },
+  "accounts": {
+    "writable_count": 8,
+    "new_token_accounts": ["base_ata", "quote_ata"],
+    "lookup_tables": ["pool-lut"]
+  },
+  "compute": {
+    "unit_limit": 300000,
+    "unit_price_micro_lamports": 10000,
+    "simulation_units_consumed": 185000
+  },
+  "execution": {
+    "max_slippage_bps": 50,
+    "blockhash_age_seconds": 20,
+    "retry_window_seconds": 60,
+    "abort_conditions": ["simulation error", "price moves beyond 50 bps"]
+  }
+}
