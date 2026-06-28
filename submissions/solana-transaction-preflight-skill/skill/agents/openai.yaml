@@ -1,0 +1,16 @@
+name: solana-transaction-preflight-skill
+description: Review Solana transaction plans before mainnet signing or broadcast.
+entrypoint: SKILL.md
+license: MIT
+tags:
+  - solana
+  - transaction
+  - preflight
+  - simulation
+  - execution-safety
+files:
+  - SKILL.md
+  - references/simulation-and-logs.md
+  - references/signer-and-account-safety.md
+  - references/mainnet-execution-readiness.md
+  - scripts/transaction_preflight_check.py
