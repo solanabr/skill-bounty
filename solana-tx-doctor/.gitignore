@@ -1,0 +1,17 @@
+# Node
+node_modules/
+dist/
+*.log
+.env
+.env.local
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Secrets
+.gh_token
+*credentials*
