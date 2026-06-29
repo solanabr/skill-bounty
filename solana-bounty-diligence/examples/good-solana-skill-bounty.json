@@ -1,0 +1,28 @@
+{
+  "title": "Solana AI Kit skill bounty",
+  "official_url": "https://superteam.fun/earn/listing/skills/",
+  "payout": {
+    "amount": 3000,
+    "currency": "USDG",
+    "rail": "Superteam Earn stablecoin prize pool"
+  },
+  "submission": {
+    "route": "github_pr",
+    "artifact": "skill folder plus PR"
+  },
+  "competition": {
+    "submission_count": 93,
+    "direct_duplicate_prs": 0
+  },
+  "evidence": {
+    "official_listing": true,
+    "platform_bot": false,
+    "maintainer_confirmed": false
+  },
+  "acceptance_criteria": [
+    "usable skill instructions",
+    "clear install path",
+    "working verification"
+  ],
+  "blockers": {}
+}

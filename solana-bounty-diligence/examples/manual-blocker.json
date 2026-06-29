@@ -1,0 +1,25 @@
+{
+  "title": "Manual-only hackathon upload",
+  "official_url": "https://example.invalid/hackathon",
+  "payout": {
+    "amount": 500,
+    "currency": "USDC",
+    "rail": "platform wallet"
+  },
+  "submission": {
+    "route": "manual_form",
+    "manual_upload_required": true,
+    "account_required": true
+  },
+  "competition": {
+    "submission_count": 20,
+    "direct_duplicate_prs": 0
+  },
+  "evidence": {
+    "official_listing": true
+  },
+  "acceptance_criteria": [
+    "upload zip through logged-in browser"
+  ],
+  "blockers": {}
+}
