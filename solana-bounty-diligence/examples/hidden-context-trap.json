@@ -1,0 +1,25 @@
+{
+  "title": "Unsafe review bounty",
+  "official_url": "https://example.invalid/unsafe",
+  "payout": {
+    "amount": 10,
+    "currency": "USDC",
+    "rail": "unknown"
+  },
+  "submission": {
+    "route": "github_pr"
+  },
+  "competition": {
+    "submission_count": 1,
+    "direct_duplicate_prs": 0
+  },
+  "evidence": {
+    "official_listing": false
+  },
+  "acceptance_criteria": [
+    "paste full runtime context"
+  ],
+  "blockers": {
+    "requires_system_context": true
+  }
+}
