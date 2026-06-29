@@ -1,0 +1,19 @@
+{
+  "id": "solana-rwa-skill",
+  "name": "Solana RWA Tokenization & Distribution Skill",
+  "type": "skill",
+  "domain": "solana-rwa",
+  "description": "Cross-domain RWA skill: Token-2022 extension selection for compliant assets (transfer hook, permanent delegate, default-frozen, confidential, interest-bearing), KYC/allowlist transfer-gating without on-chain PII, slot-pinned holder snapshots, pro-rata push and Merkle-claim distributions (Jito-distributor lineage), PDA+Squads treasury design, on-chain memo receipts and reconciliation, and the legal/compliance surface mapped to code. Net-new vs the kit's seed crypto-legal/position-manager/auditor skills — none cover issuance or distribution mechanics.",
+  "source": "https://github.com/Techkeyy/solana-rwa",
+  "install": {
+    "method": "submodule",
+    "command": "git submodule add https://github.com/Techkeyy/solana-rwa .claude/skills/ext/solana-rwa",
+    "env": []
+  },
+  "license": "MIT",
+  "maintainer": "Techkeyy",
+  "signal": { "stars": null, "last_commit": "2026-06", "reputability": "community-submission (Superteam Brasil skill bounty)" },
+  "default_installed": false,
+  "safety": "clean — pure-markdown skill plus two short, read-only TypeScript reference utilities (holder snapshot + Merkle tree build). No installers beyond a standard skill-copy install.sh, no telemetry, no curl|sh, no key custody (signing/value movement is left to the user's multisig). Holder/cap-table data is git-ignored by default. Extends solana-dev-skill; delegates program scaffolding to it.",
+  "tags": ["rwa", "tokenization", "token-2022", "token-extensions", "compliance", "transfer-hook", "permanent-delegate", "distribution", "merkle-distributor", "dividends", "snapshot", "treasury", "squads", "solana"]
+}
