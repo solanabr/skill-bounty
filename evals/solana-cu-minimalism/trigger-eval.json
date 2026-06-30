@@ -1,0 +1,18 @@
+[
+  {"query": "I just added a new instruction to my anchor program that transfers from a vault to multiple recipients in a loop, can you review it for compute unit usage?", "should_trigger": true},
+  {"query": "this anchor escrow program keeps hitting ComputeBudgetExceeded on devnet, here's the handler in programs/escrow/src/lib.rs, what's eating the CU", "should_trigger": true},
+  {"query": "can you write the deposit instruction for my pinocchio vault program, accounts are vault_pda, depositor, system_program", "should_trigger": true},
+  {"query": "just ran /profile-cu and the close_pool instruction is 45k CU, way more than I expected, can you take a look", "should_trigger": true},
+  {"query": "hey can u help cut down cu on my anchor ix it keeps failing on cu limit lol", "should_trigger": true},
+  {"query": "I'm about to implement a new instruction in my Anchor program called settle_auction that iterates over up to 20 bidders and refunds losers via CPI to the token program, can you write it?", "should_trigger": true},
+  {"query": "optimize my program, it's the staking vault from earlier in this chat", "should_trigger": true},
+  {"query": "can you make this account struct zero-copy instead of a regular Account, it's getting big", "should_trigger": true},
+  {"query": "can you optimize this React component's re-renders, it's part of our Solana dapp's frontend", "should_trigger": false},
+  {"query": "what's the gas cost of an Ethereum CALL opcode vs a Solana CPI, just curious how they compare conceptually", "should_trigger": false},
+  {"query": "write a script to deploy my anchor program to devnet", "should_trigger": false},
+  {"query": "explain what compute units are on Solana, I'm new to this", "should_trigger": false},
+  {"query": "rust vec push performance, is it amortized O(1)? this isn't for a Solana project", "should_trigger": false},
+  {"query": "convert this @solana/web3.js call to @solana/kit in my Next.js app", "should_trigger": false},
+  {"query": "audit my anchor program for security vulnerabilities, not performance, just security", "should_trigger": false},
+  {"query": "what does cu mean, my friend texted me 'cu later' and idk what it means", "should_trigger": false}
+]
