@@ -1,0 +1,41 @@
+{
+  "skill_name": "solana-wallet-ux",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I'm building a Solana dApp with Phantom. Users are complaining that when they switch accounts in their wallet, the UI still shows the old account's balance and NFTs. How do I fix this? I'm using React and TanStack Query.",
+      "expected_output": "Code that handles the accountChanged event by resetting cached wallet data and refetching for the new account, using queryClient.clear() and a refetch callback, matching the Critical: Reset State on Switch pattern.",
+      "expectations": [
+        "The output handles the accountChanged event from the Phantom provider",
+        "The output clears cached data (queryClient.clear() or equivalent) on account switch",
+        "The output refetches data for the new account address",
+        "The output includes both the whitelisted-account path and the not-yet-whitelisted silent reconnect path",
+        "The output does not auto-retry if the user rejects the reconnect"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "My Anchor program transactions are failing and users just see 'Transaction failed' with no explanation. The program has custom error codes like 6001 for AmountTooLarge and 6002 for InsufficientFunds. How do I parse these errors and show users what went wrong with a retry button?",
+      "expected_output": "Code that uses AnchorError.parse() to extract error codes and messages from transaction logs, maps them to user-readable messages and recovery actions, and renders an error UI with appropriate recovery buttons.",
+      "expectations": [
+        "The output uses AnchorError.parse() to parse errors from logs",
+        "The output maps error codes to user-readable messages",
+        "The output provides a recovery action per error class (not just a message)",
+        "The output includes a UI component with aria-live for screen reader announcements",
+        "The output shows a non-judgmental error message for user-rejected transactions"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "I need to add mobile wallet support to my Solana dApp using Phantom deep links. How do I implement the connect flow with redirect callbacks on iOS? Users should be able to connect, and when they come back to my app I need to handle the redirect response safely.",
+      "expected_output": "Code that generates the Phantom deep link connect URL with encryption, handles the redirect callback with null guards on all query parameters, decrypts the response safely with null checks on nacl.box.open.after, and wraps JSON parsing in try/catch.",
+      "expectations": [
+        "The output generates a phantom.app/ul/v1/connect deep link with redirect_link and encryption parameters",
+        "The output guards all searchParams.get() calls for missing parameters before decoding",
+        "The output checks the return value of nacl.box.open.after() for null before using the decrypted data",
+        "The output wraps JSON.parse in a try/catch to handle malformed payloads",
+        "The output handles the errorCode path for user-rejected connections"
+      ]
+    }
+  ]
+}
