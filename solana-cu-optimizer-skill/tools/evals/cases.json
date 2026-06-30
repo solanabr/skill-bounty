@@ -1,0 +1,20 @@
+{
+  "description": "Reproducible eval for the cu-optimizer skill. Builds the pda-bench program, benches both code paths with Mollusk, and asserts the cached-bump optimization is real and that the regression gate fires. Numbers are MEASURED on the runner's toolchain — none are hard-coded.",
+  "program": "tools/examples/pda-bench",
+  "report": "tools/bencher/out/compute_units.md",
+  "cases": [
+    {
+      "name": "derive_slow",
+      "path": "find_program_address (searches the bump every call)",
+      "reference_cu": 12136,
+      "reference_source": "https://github.com/solana-developers/cu_optimizations"
+    },
+    {
+      "name": "derive_fast",
+      "path": "create_program_address with the known bump (cached-bump pattern)",
+      "reference_cu": 1651,
+      "reference_source": "https://github.com/solana-developers/cu_optimizations"
+    }
+  ],
+  "note": "reference_cu values are the published Anza figures for context only; the eval asserts RELATIVE properties against freshly measured numbers (see expected.json)."
+}

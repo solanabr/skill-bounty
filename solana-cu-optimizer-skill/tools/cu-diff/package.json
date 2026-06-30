@@ -1,0 +1,16 @@
+{
+  "name": "cu-diff",
+  "version": "0.1.0",
+  "description": "Zero-dependency CU regression gate: diff two Mollusk compute_units.md reports and fail on regression.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "cu-diff": "./cu-diff.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

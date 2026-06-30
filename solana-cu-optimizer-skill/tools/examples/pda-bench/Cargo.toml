@@ -1,0 +1,19 @@
+[package]
+name = "pda-bench"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Minimal native Solana program demonstrating the cached-PDA-bump CU win (used by the cu-optimizer eval harness)."
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+# Pinned to the current Solana program SDK (see ../../../skill/resources.md).
+[dependencies]
+solana-program = "4.0.0"
+
+# Release profile mirrors a realistic on-chain build so benchmarked CU is representative.
+[profile.release]
+overflow-checks = true
+lto = "fat"
+codegen-units = 1

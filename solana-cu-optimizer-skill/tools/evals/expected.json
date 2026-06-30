@@ -1,0 +1,13 @@
+{
+  "required_instructions": ["derive_slow", "derive_fast"],
+  "assertions": {
+    "slow_greater_than_fast": true,
+    "min_absolute_delta_cu": 5000,
+    "min_ratio_slow_over_fast": 1.5
+  },
+  "gate_behavior": {
+    "no_change_exit_code": 0,
+    "regression_exit_code": 1
+  },
+  "rationale": "The cached-bump win (find_program_address -> create_program_address, x ITERS derivations) makes the slow path consume materially more CU than the fast path. Measured on platform-tools v1.54 (solana-program 4.0.0): derive_slow=24265, derive_fast=12335 (Δ=11930, ~1.97x). Exact CU varies by toolchain, so we assert conservative floors (>=5000 CU and >=1.5x) safely below the measured values."
+}
