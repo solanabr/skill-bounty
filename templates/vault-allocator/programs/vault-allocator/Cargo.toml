@@ -1,0 +1,28 @@
+[package]
+name = "vault-allocator"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "SVS-9 allocator vault: idle reserve + Meteora/Orca child allocations, Jupiter rebalancing, with anti-exploit guards."
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "vault_allocator"
+
+[features]
+no-entrypoint = []
+cpi = ["no-entrypoint"]
+default = []
+# Enable a real Pyth pull-oracle (`PriceUpdateV2`) read in guards.rs:
+#   anchor build -- --features pyth
+pyth = ["dep:pyth-solana-receiver-sdk"]
+
+[dependencies]
+anchor-lang = "0.31"
+anchor-spl = "0.31"
+# Real Pyth pull-oracle SDK; 1.0.1 pins anchor-lang ^0.31.1 (matches above).
+# Optional + off by default so the skeleton builds with zero external oracle.
+pyth-solana-receiver-sdk = { version = "1.0.1", optional = true }
+# Add pinned venue CPI crates when wiring real integrations, e.g.:
+# meteora-dlmm-cpi = { version = "...", features = ["cpi"] }
+# whirlpools-cpi   = { version = "...", features = ["cpi"] }
