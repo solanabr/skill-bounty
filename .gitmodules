@@ -1,0 +1,3 @@
+[submodule "skills/solana-token-intelligence-skill"]
+	path = skills/solana-token-intelligence-skill
+	url = https://github.com/ulsreall/solana-token-intelligence-skill.git
