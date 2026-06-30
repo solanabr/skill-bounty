@@ -1,0 +1,2002 @@
+{
+  "provenance": {
+    "source": "jupiter-predict",
+    "baseUrl": "https://api.jup.ag/prediction/v1",
+    "endpoint": "/events?status=open",
+    "capturedAt": "2026-06-30T16:13:11.188Z",
+    "note": "Reduced from raw Jupiter Predict OPEN-market payloads. Prices are only included for markets whose source status was open and result was null.",
+    "rawSources": [
+      {
+        "origin": "examples/score-a-real-market/fixtures/raw/jup-events-open.json",
+        "sha256": "26db62af2645e5e9749a64ae5a4c5c38f5ad91bdf3014c77853f6d93417a5b58",
+        "resolvedMarkets": 248
+      }
+    ]
+  },
+  "prices": [
+    {
+      "marketId": "POLY-1057883",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 250,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 14000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-1057916",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↓ 15,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 40000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-1339767",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↓ 50,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 620000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-1339768",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↓ 40,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 300000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-1339769",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↓ 30,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 120000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-1343219",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↓ 20,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 50000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-1343220",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↓ 10,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 37000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-1343228",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↓ 5,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 25000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-1345531",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 90,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 200000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-1393068",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 500,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 15000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-1393070",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 1,000,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 12000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069635",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Lionel Messi",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 525000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069636",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Erling Haaland",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 70000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069637",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Cristiano Ronaldo",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069638",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Kylian Mbappe",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 270000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069639",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Jude Bellingham",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069640",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Lamine Yamal",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 4000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069641",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Raphinha",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069643",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Noah Okafor",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069644",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Edin Džeko",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069646",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Vinicius Junior",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 22000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069647",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Rodrygo",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069648",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Igor Thiago",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069651",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Amad Diallo",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069652",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Viktor Gyökeres",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069655",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Mohamed Salah",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069656",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Ferran Torres",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069657",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Dani Olmo",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069658",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Marcus Thuram",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069659",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Desire Doue",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069660",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Ousmane Dembele",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 83000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069661",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Bradley Barcola",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069662",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Michael Olise",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069663",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Sadio Mane",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069664",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Luis Diaz",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069665",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Rafael Leao",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069666",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Ivan Perišić",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069667",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Julian Alvarez",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069668",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Andrej Kramarić",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069669",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Bukayo Saka",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069670",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Harry Kane",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 40000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069672",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Antoine Semenyo",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069673",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Lautaro Martinez",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069674",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Mikel Oyarzabal",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 9000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069675",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Bruno Fernandes",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069677",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Pedri",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069678",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Dion Beljo",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069679",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Luis Javier Suárez",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069680",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Endrick",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069687",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Folarin Balogun",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2069690",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Romelu Lukaku",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415420",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Mexico",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 630000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415425",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Switzerland",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 680000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415427",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Bosnia and Herzegovina",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 190000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415437",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — USA",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 840000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415438",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Australia",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 440000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415446",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Ecuador",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 380000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415452",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Ivory Coast",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 370000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415457",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Sweden",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 110000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415458",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Belgium",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 590000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415460",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Egypt",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 570000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415462",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Spain",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 860000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415465",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Cape Verde",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 90000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415466",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — France",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 890000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415467",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Senegal",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 420000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415468",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Norway",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 650000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415470",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Argentina",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 920000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415471",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Austria",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 147000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415472",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Algeria",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 340000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415474",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Portugal",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 700000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415475",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Colombia",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 800000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415477",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — DR Congo",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 130000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415478",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — England",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 890000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415479",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Croatia",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 300000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2415481",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Ghana",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 210000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2467206",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 95,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 170000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2467207",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 85,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 260000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2467208",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 80,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 350000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2467209",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 75,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 490000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2467210",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 70,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 630000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-2730613",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 65,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 940000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558934",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Spain",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 113000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558935",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — England",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 101000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558936",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — France",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 289000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558937",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Brazil",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 71000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558938",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Argentina",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 194000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558940",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Portugal",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 61000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558943",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — USA",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 28000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558945",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Mexico",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 17000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558946",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Belgium",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 14000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558947",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Colombia",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 28000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558951",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Norway",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 20000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558952",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Canada",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 3000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558955",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Ecuador",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 6000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558956",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Paraguay",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 3000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558958",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Australia",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558963",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Morocco",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 39000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558965",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Senegal",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 5000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558966",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Ivory Coast",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 4000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558967",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Ghana",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558968",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Egypt",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558969",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Algeria",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558970",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Cape Verde",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558974",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Switzerland",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 9000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558975",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Austria",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558976",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Croatia",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 5000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558980",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Sweden",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558981",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Congo DR",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-558983",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Bosnia-Herzegovina",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559652",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Gavin Newsom",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 205000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559653",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Alexandria Ocasio-Cortez",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 106000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559654",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Pete Buttigieg",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 41000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559655",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Josh Shapiro",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 54000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559656",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Wes Moore",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 15000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559657",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Stephen A. Smith",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 11000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559658",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Kamala Harris",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 64000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559659",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Gretchen Whitmer",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 9000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559660",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Andy Beshear",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 23000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559661",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Jon Ossoff",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 93000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559662",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Mark Cuban",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 10000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559663",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — J.B. Pritzker",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 11000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559664",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Raphael Warnock",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559665",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Cory Booker",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 9000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559666",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Tim Walz",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559667",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Michelle Obama",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 12000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559668",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Mark Kelly",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 15000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559669",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Rahm Emanuel",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 17000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559670",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Gina Raimondo",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559671",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Zohran Mamdani",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559672",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Roy Cooper",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 10000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559673",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — John Fetterman",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559674",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Jared Polis",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559675",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Jon Stewart",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 26000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559676",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Barack Obama",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559677",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Hillary Clinton",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559678",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Liz Cheney",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559679",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Bernie Sanders",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559680",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Phil Murphy",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559681",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — LeBron James",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559682",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Hunter Biden",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559683",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — George Clooney",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559684",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Chelsea Clinton",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 9000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559685",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — MrBeast",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559686",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Dwayne 'The Rock' Johnson",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 11000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559687",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Oprah Winfrey",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559688",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Andrew Yang",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559689",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Beto O’Rourke",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559690",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Kim Kardashian",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559691",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Chris Murphy",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 9000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559692",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Jasmine Crockett",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559693",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Ruben Gallego",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559694",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Ro Khanna",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 16000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559695",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — James Talarico",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 14000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-559696",
+      "eventId": "POLY-30829",
+      "question": "Democratic Presidential Nominee 2028 — Graham Platner",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 21000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561229",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — JD Vance",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 195000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561230",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Gavin Newsom",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 122000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561231",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Alexandria Ocasio-Cortez",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 50000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561232",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Pete Buttigieg",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 22000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561233",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Josh Shapiro",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 28000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561234",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Marco Rubio",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 138000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561235",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Wes Moore",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 9000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561236",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Gretchen Whitmer",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561237",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Andy Beshear",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 11000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561238",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Glenn Youngkin",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561239",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Kamala Harris",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 37000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561240",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Stephen Smith",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561241",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — JB Pritzker",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 10000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561242",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Tulsi Gabbard",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 9000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561243",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Donald Trump",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 16000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561244",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Donald Trump Jr.",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 11000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561245",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Nikki Haley",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561246",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Ron DeSantis",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 13000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561247",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Tim Walz",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561248",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Vivek Ramaswamy",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561249",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Greg Abbott",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 9000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561250",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Elon Musk",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561251",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — LeBron James",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561252",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Dwayne 'The Rock' Johnson",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 16000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561253",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Tucker Carlson",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 20000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561254",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Kim Kardashian",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561255",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Ivanka Trump",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561256",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Zohran Mamdani",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561257",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Michelle Obama",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561258",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Jamie Dimon",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 9000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561259",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Ro Khanna",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 11000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561260",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Thomas Massie",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 12000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561261",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Jon Ossoff",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 57000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561262",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — James Talarico",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 9000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561263",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Eric Trump",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561264",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Pete Hegseth",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 7000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-561265",
+      "eventId": "POLY-31552",
+      "question": "Presidential Election Winner 2028 — Jalen Brunson",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 6000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-567621",
+      "eventId": "POLY-34044",
+      "question": "Will China invade Taiwan by end of 2026? — Yes",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 54000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-573655",
+      "eventId": "POLY-36173",
+      "question": "When will Bitcoin hit $150k? — by June 30, 2026",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-573656",
+      "eventId": "POLY-36173",
+      "question": "When will Bitcoin hit $150k? — by December 31, 2026",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 46000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-601818",
+      "eventId": "POLY-45915",
+      "question": "Brazil Presidential Election — Tarcisio de Freitas",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-601819",
+      "eventId": "POLY-45915",
+      "question": "Brazil Presidential Election — Luiz Inácio Lula da Silva",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 570000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-601820",
+      "eventId": "POLY-45915",
+      "question": "Brazil Presidential Election — Jair Bolsonaro",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 6000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-601821",
+      "eventId": "POLY-45915",
+      "question": "Brazil Presidential Election — Fernando Haddad",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 11000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-601822",
+      "eventId": "POLY-45915",
+      "question": "Brazil Presidential Election — Michelle Bolsonaro",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 31000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-601823",
+      "eventId": "POLY-45915",
+      "question": "Brazil Presidential Election — Eduardo Bolsonaro",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-601824",
+      "eventId": "POLY-45915",
+      "question": "Brazil Presidential Election — Ratinho Júnior",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-601825",
+      "eventId": "POLY-45915",
+      "question": "Brazil Presidential Election — Renan Santos",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 122000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-601826",
+      "eventId": "POLY-45915",
+      "question": "Brazil Presidential Election — Flávio Bolsonaro",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 237000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-601827",
+      "eventId": "POLY-45915",
+      "question": "Brazil Presidential Election — Ronaldo Caiado",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 13000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-601828",
+      "eventId": "POLY-45915",
+      "question": "Brazil Presidential Election — Romeu Zema",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 13000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-601829",
+      "eventId": "POLY-45915",
+      "question": "Brazil Presidential Election — Camilo Santana",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 8000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-601830",
+      "eventId": "POLY-45915",
+      "question": "Brazil Presidential Election — Geraldo Alckmin",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 6000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-601831",
+      "eventId": "POLY-45915",
+      "question": "Brazil Presidential Election — Eduardo Leite",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 1000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-601832",
+      "eventId": "POLY-45915",
+      "question": "Brazil Presidential Election — Aldo Rebelo",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-601833",
+      "eventId": "POLY-45915",
+      "question": "Brazil Presidential Election — Tereza Cristina",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 5000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-601834",
+      "eventId": "POLY-45915",
+      "question": "Brazil Presidential Election — Helder Barbalho",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-701486",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 200,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 20000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-701487",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 190,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 17000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-701488",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 180,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 22000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-701489",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 170,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 25000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-701490",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 160,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 33000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-701491",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 150,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 40000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-701492",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 140,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 57000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-701493",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 130,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 50000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-701494",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 120,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 80000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-701495",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 110,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 110000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-701496",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 100,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 130000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-701501",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↓ 55,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 780000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-701502",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↓ 45,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 440000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-701503",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↓ 35,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 170000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-701504",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↓ 25,000",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 70000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898409",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Lando Norris",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 11000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898410",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Oscar Piastri",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 9000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898411",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — George Russell",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 240000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898412",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Kimi Antonelli",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 518000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898413",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Max Verstappen",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 42000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898414",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Isack Hadjar",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 4000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898415",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Charles Leclerc",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 11000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898416",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Lewis Hamilton",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 122000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898417",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Fernando Alonso",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898418",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Lance Stroll",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 4000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898419",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Esteban Ocon",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 3000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898420",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Oliver Bearman",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898421",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Nico Hülkenberg",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898422",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Gabriel Bortoleto",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898423",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Pierre Gasly",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 3000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898424",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Franco Colapinto",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 3000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898425",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Liam Lawson",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898426",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Arvid Lindblad",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 3000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898427",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Alexander Albon",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898428",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Carlos Sainz Jr.",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 3000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898429",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Valtteri Bottas",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 2000,
+      "status": "open"
+    },
+    {
+      "marketId": "POLY-898430",
+      "eventId": "POLY-100371",
+      "question": "F1 Drivers' Champion — Sergio Pérez",
+      "capturedAt": "2026-06-30T16:13:11.188Z",
+      "marketYesPriceUsdMicro": 4000,
+      "status": "open"
+    }
+  ]
+}
