@@ -1,0 +1,913 @@
+{
+  "provenance": {
+    "source": "jupiter-predict",
+    "baseUrl": "https://api.jup.ag/prediction/v1",
+    "endpoint": "/events",
+    "capturedAt": "2026-06-30T13:57:40.785Z",
+    "note": "Reduced from raw Jupiter Predict payloads captured live by the operator from a permitted (GB) region. Outcomes are real resolutions; rawSources sha256 anchors this fixture to those bytes.",
+    "rawSources": [
+      {
+        "origin": "examples/score-a-real-market/fixtures/raw/jup-events-closed.json",
+        "sha256": "a65aa250be33c68a411e2bd2de993d6815a9221ae6e2db5ace6d789bc4c11494",
+        "resolvedMarkets": 52
+      },
+      {
+        "origin": "examples/score-a-real-market/fixtures/raw/jup-events-open.json",
+        "sha256": "26db62af2645e5e9749a64ae5a4c5c38f5ad91bdf3014c77853f6d93417a5b58",
+        "resolvedMarkets": 71
+      }
+    ]
+  },
+  "markets": [
+    {
+      "marketId": "POLY-1339746",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↓ 60,000",
+      "resolveAt": "2026-02-06T02:53:45.000Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-1345526",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 70,000",
+      "resolveAt": "2026-02-07T03:36:13.000Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-1345529",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 75,000",
+      "resolveAt": "2026-03-17T03:01:01.067Z",
+      "marketResultPubkey": "5gUFT1U6LbETGuUhLxrah255V4D9uM5J939jXHiBcQ7t",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-1345530",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 80,000",
+      "resolveAt": "2026-05-04T06:43:38.567Z",
+      "marketResultPubkey": "85p4uTgFNrdiiUFrtko7g8CADh8DTEsu96yEKSwwKkGq",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-2069642",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Heung-Min Son",
+      "resolveAt": "2026-06-29T12:46:53.766Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2069645",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Scott McTominay",
+      "resolveAt": "2026-06-29T07:55:36.024Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2069649",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Deniz Undav",
+      "resolveAt": "2026-06-30T02:53:37.651Z",
+      "marketResultPubkey": "Fs5xkHbZ1aGdfZKigFF7Qh9uq39f2X3ptsUBAqePSBkB",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2069650",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Serge Gnabry",
+      "resolveAt": "2026-06-30T02:57:33.553Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2069653",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Depay Memphis",
+      "resolveAt": "2026-06-26T23:40:37.624Z",
+      "marketResultPubkey": "B6kZwUDGSc3otdRsjc8ZJ1D9tu4vUBnKAbPLu5rM2kMp",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2069654",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Cody Gakpo",
+      "resolveAt": "2026-06-30T06:25:20.040Z",
+      "marketResultPubkey": "5LYZEAJpPVNDdGPxV8fanbFSiVMnNdCv6wN5EJqJL8jU",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2069676",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Federico Valverde",
+      "resolveAt": "2026-06-27T09:38:02.278Z",
+      "marketResultPubkey": "JD8gXxz3pFvPdPXt5MHnFMQkm5XgtTJbvM2dwYp4RarW",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2069681",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Kai Havertz",
+      "resolveAt": "2026-06-30T02:55:35.877Z",
+      "marketResultPubkey": "4WfhCgZ4gxRJf1TwyNESGVjaoL4mgQnUxxt9MXshhXQw",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2069691",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Florian Wirtz",
+      "resolveAt": "2026-06-30T02:59:31.233Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2069694",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Tim Payne",
+      "resolveAt": "2026-06-27T09:40:08.006Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2069704",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Memphis Depay",
+      "resolveAt": "2026-06-30T06:23:27.814Z",
+      "marketResultPubkey": "3ior8F6yGp5YvQxyP5BWNAxQNhtnkbmwdbPcYgJQxFt4",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2069706",
+      "eventId": "POLY-413862",
+      "question": "2026 FIFA World Cup: Top Goalscorer — Donyell Malen",
+      "resolveAt": "2026-06-30T06:27:25.745Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2410570",
+      "eventId": "POLY-548274",
+      "question": "What price will Bitcoin hit in June? — ↓ 70,000",
+      "resolveAt": "2026-06-09T13:27:45.523Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-2410571",
+      "eventId": "POLY-548274",
+      "question": "What price will Bitcoin hit in June? — ↓ 67,500",
+      "resolveAt": "2026-06-09T13:27:45.523Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-2410572",
+      "eventId": "POLY-548274",
+      "question": "What price will Bitcoin hit in June? — ↓ 65,000",
+      "resolveAt": "2026-06-09T13:27:45.523Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-2410573",
+      "eventId": "POLY-548274",
+      "question": "What price will Bitcoin hit in June? — ↓ 62,500",
+      "resolveAt": "2026-06-09T13:27:45.523Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-2410574",
+      "eventId": "POLY-548274",
+      "question": "What price will Bitcoin hit in June? — ↓ 60,000",
+      "resolveAt": "2026-06-09T13:27:45.523Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-2415421",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — South Korea",
+      "resolveAt": "2026-06-28T03:52:45.284Z",
+      "marketResultPubkey": "D2vF6rDzcYJZvZdAikV5co2PKHoWKHXRTeA9HwhxdzNh",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415422",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — South Africa",
+      "resolveAt": "2026-06-28T23:09:39.162Z",
+      "marketResultPubkey": "DVVaPSma8CarHWoJU4ZJ38ddNgwJQY3DipVfnBDHUmHq",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415423",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Czechia",
+      "resolveAt": "2026-06-25T05:07:21.019Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415424",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Canada",
+      "resolveAt": "2026-06-28T23:07:44.483Z",
+      "marketResultPubkey": "EHxQJMQtZfTdWx2kw4do7F2KYQeP8G4FMd8tPiNbkJyC",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-2415426",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Qatar",
+      "resolveAt": "2026-06-24T23:19:19.288Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415428",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Brazil",
+      "resolveAt": "2026-06-29T21:08:54.905Z",
+      "marketResultPubkey": "4cp8QNs3Uq7W2H4uegLWBD4Z65bUJM4wmiaepK9uhJaC",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-2415429",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Morocco",
+      "resolveAt": "2026-06-30T05:58:23.459Z",
+      "marketResultPubkey": "CPSpWszchevUpuF2974gjaSVQXajSp69j91Yt2QYiT1H",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-2415430",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Scotland",
+      "resolveAt": "2026-06-28T01:22:59.422Z",
+      "marketResultPubkey": "6j8qsALXSjaNcXnsdUQQF8AyRRhidSCm9FA8tGqFv7r5",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415435",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Haiti",
+      "resolveAt": "2026-06-20T07:05:51.545Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415440",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Paraguay",
+      "resolveAt": "2026-06-30T01:54:03.009Z",
+      "marketResultPubkey": "2phqUE6cwDcYsagxvVbxkuB78tfN35n6VhKgW1du1kfs",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-2415443",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Turkiye",
+      "resolveAt": "2026-06-20T07:48:53.867Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415445",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Germany",
+      "resolveAt": "2026-06-30T01:50:14.303Z",
+      "marketResultPubkey": "EBwNeQ3SBh3aPeayrkbeshynY5GwbrsoJKak152qFNQd",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415453",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Curacao",
+      "resolveAt": "2026-06-26T00:12:32.378Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415454",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Netherlands",
+      "resolveAt": "2026-06-30T05:59:48.739Z",
+      "marketResultPubkey": "8ZFAtS6XBKAJWw35VTgii83WREavSGaRgyPvHYmFQA1B",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415455",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Japan",
+      "resolveAt": "2026-06-29T21:05:52.224Z",
+      "marketResultPubkey": "HQfA9tsQzbgGqsSQUsFCjJERjcMHvHFB6yTbHLyXecT6",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415456",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Tunisia",
+      "resolveAt": "2026-06-21T07:59:49.114Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415459",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Iran",
+      "resolveAt": "2026-06-28T06:31:22.895Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415461",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — New Zealand",
+      "resolveAt": "2026-06-27T07:04:23.465Z",
+      "marketResultPubkey": "Dq4vHdPVDPFSdVJQNQkrHGjuwuBK57aggtpLEfrJwtvC",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415463",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Uruguay",
+      "resolveAt": "2026-06-27T04:51:55.032Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415464",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Saudi Arabia",
+      "resolveAt": "2026-06-27T04:50:52.454Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415469",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Iraq",
+      "resolveAt": "2026-06-26T23:17:39.843Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415473",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Jordan",
+      "resolveAt": "2026-06-23T07:23:22.995Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415476",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Uzbekistan",
+      "resolveAt": "2026-06-28T03:54:41.536Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2415480",
+      "eventId": "POLY-550029",
+      "question": "World Cup: Nation To Reach Round of 16 — Panama",
+      "resolveAt": "2026-06-24T03:15:08.740Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2436558",
+      "eventId": "POLY-548274",
+      "question": "What price will Bitcoin hit in June? — ↑ 65,000",
+      "resolveAt": "2026-06-15T00:25:26.941Z",
+      "marketResultPubkey": "594GodX89jXcXU5c13cXRbSqYyTZNRQj8USgSSDkBoeV",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-2463847",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↓ 60,000",
+      "resolveAt": "2026-06-24T19:32:48.620Z",
+      "marketResultPubkey": "69Cwh4NbKeajJsXJWBqtBpoCJVkuUPCvdauMr8Zpy4kD",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-2467211",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 65,000",
+      "resolveAt": "2026-06-15T00:25:23.250Z",
+      "marketResultPubkey": "3vUrmf43F3TysTiPjNkN8qErJmLEMSo5pHEYvo7iFq67",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-2614954",
+      "eventId": "POLY-614048",
+      "question": "Elon Musk # tweets June 23 - June 30, 2026? — <20",
+      "resolveAt": "2026-06-23T20:00:43.769Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2614963",
+      "eventId": "POLY-614048",
+      "question": "Elon Musk # tweets June 23 - June 30, 2026? — 20-39",
+      "resolveAt": "2026-06-23T22:33:33.813Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2614972",
+      "eventId": "POLY-614048",
+      "question": "Elon Musk # tweets June 23 - June 30, 2026? — 40-59",
+      "resolveAt": "2026-06-24T18:36:36.671Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2614983",
+      "eventId": "POLY-614048",
+      "question": "Elon Musk # tweets June 23 - June 30, 2026? — 60-79",
+      "resolveAt": "2026-06-25T07:56:49.547Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2614997",
+      "eventId": "POLY-614048",
+      "question": "Elon Musk # tweets June 23 - June 30, 2026? — 80-99",
+      "resolveAt": "2026-06-25T10:06:06.759Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2615008",
+      "eventId": "POLY-614048",
+      "question": "Elon Musk # tweets June 23 - June 30, 2026? — 100-119",
+      "resolveAt": "2026-06-26T06:12:02.489Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2615017",
+      "eventId": "POLY-614048",
+      "question": "Elon Musk # tweets June 23 - June 30, 2026? — 120-139",
+      "resolveAt": "2026-06-27T05:57:52.288Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2615023",
+      "eventId": "POLY-614048",
+      "question": "Elon Musk # tweets June 23 - June 30, 2026? — 140-159",
+      "resolveAt": "2026-06-27T15:58:55.888Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2615030",
+      "eventId": "POLY-614048",
+      "question": "Elon Musk # tweets June 23 - June 30, 2026? — 160-179",
+      "resolveAt": "2026-06-29T01:58:40.403Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2615032",
+      "eventId": "POLY-614048",
+      "question": "Elon Musk # tweets June 23 - June 30, 2026? — 180-199",
+      "resolveAt": "2026-06-29T13:41:22.568Z",
+      "marketResultPubkey": "B4SMUSuH7wqZrJu9wjEBGeuP7YV5wBbHKqZnhHDJXHks",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2615035",
+      "eventId": "POLY-614048",
+      "question": "Elon Musk # tweets June 23 - June 30, 2026? — 200-219",
+      "resolveAt": "2026-06-29T18:14:04.048Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-2615039",
+      "eventId": "POLY-614048",
+      "question": "Elon Musk # tweets June 23 - June 30, 2026? — 220-239",
+      "resolveAt": "2026-06-30T04:48:53.068Z",
+      "marketResultPubkey": "5zf4JgEptwXuSQbNG5qtWUTPRJ3UbJb6SYrZyfHfAkoT",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558939",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Germany",
+      "resolveAt": "2026-06-30T02:40:18.633Z",
+      "marketResultPubkey": "E1bLWjoHfqAcLDFUsqzTd9c4ZzruGEYs3ZZz7FACGe4Q",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558941",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Netherlands",
+      "resolveAt": "2026-06-30T07:01:38.125Z",
+      "marketResultPubkey": "CMExyNwmXV2pFgX7ikkTHNavwb6aedEn5zkVfdcqxzEV",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558942",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Italy",
+      "resolveAt": "2026-05-19T13:13:31.960Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558944",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Uruguay",
+      "resolveAt": "2026-06-27T05:18:49.752Z",
+      "marketResultPubkey": "4bq8qx6qpvs54jLRiosGLbyEVsxUfs95fEBitjGstKpF",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558948",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Peru",
+      "resolveAt": "2026-05-19T13:13:31.960Z",
+      "marketResultPubkey": "",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558949",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Japan",
+      "resolveAt": "2026-06-29T22:15:43.616Z",
+      "marketResultPubkey": "HuvmCbWGNunCdFnMVr48b8EScsszPEuQsi61jMWniLK7",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558954",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Tunisia",
+      "resolveAt": "2026-06-21T10:14:28.965Z",
+      "marketResultPubkey": "5REmVgKCbAjmZr4pwFYz6UfXpo1iKk8MDu7zWxYz8bCg",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558957",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — New Zealand",
+      "resolveAt": "2026-06-27T10:26:19.964Z",
+      "marketResultPubkey": "HQGuukWCb7GVrz1wzZU5qfR6yytrxEcR3LzjFfFiUpk5",
+      "settlementPriceBuyYesUsd": 1000,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558959",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Iran",
+      "resolveAt": "2026-06-28T07:12:31.924Z",
+      "marketResultPubkey": "BrmpnkqppdRooEq19FJCK3raniLmPF5baWUB9JDBsACA",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558960",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Uzbekistan",
+      "resolveAt": "2026-06-28T07:12:31.951Z",
+      "marketResultPubkey": "XGKiUtDx4fzJrtzFP7ioG2d3gJTrnVBHp67qDv3pt3c",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558961",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — South Korea",
+      "resolveAt": "2026-06-28T07:12:31.951Z",
+      "marketResultPubkey": "AxFFhr5EUwmtSWRHEQTRaG9ZZjnoCQwr96jyrBGzWyGf",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558962",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Jordan",
+      "resolveAt": "2026-06-23T08:07:42.596Z",
+      "marketResultPubkey": "DGgxQmiZoUkgyjU4VuKKRCXTUnC8NwDXbgXSayxfmuYV",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558964",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — South Africa",
+      "resolveAt": "2026-06-29T00:05:52.707Z",
+      "marketResultPubkey": "DNfcVA8DmoWXRHAG86knxirW2CCxcMhQwc3yEgBHjwqX",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558971",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Qatar",
+      "resolveAt": "2026-06-25T00:13:04.212Z",
+      "marketResultPubkey": "AS5ab96g8ZEmfLBJrvK7Kfctf3sdrFNaZkJhRm6u3WTC",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558972",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Saudi Arabia",
+      "resolveAt": "2026-06-27T08:08:21.486Z",
+      "marketResultPubkey": "D67Tv4rCNXs6oy14VxcYMpjWzSePSy5f15ZLGqzqAg2N",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558973",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Scotland",
+      "resolveAt": "2026-06-28T04:27:14.399Z",
+      "marketResultPubkey": "D35id1tivV9rs8QRew6j5NqdQAMn598f1eNFNW8QxYF4",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558977",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Haiti",
+      "resolveAt": "2026-06-20T06:10:54.574Z",
+      "marketResultPubkey": "6xPJ7z2ht6Zy2Pp1HztxBxdNjhNkEc3BVr3vhtJ8ijWc",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558978",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Curaçao",
+      "resolveAt": "2026-06-26T01:10:26.525Z",
+      "marketResultPubkey": "D61rCmaoLtHPYLgVE3PdDNW1u1XVPS8kg7B8kFiDCTgx",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558979",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Panama",
+      "resolveAt": "2026-06-24T08:27:12.721Z",
+      "marketResultPubkey": "2GYwGvdD2wBgCJwBBsVEBZoe9YgkK7g9XAkMKXqcrgne",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558982",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Iraq",
+      "resolveAt": "2026-06-27T00:20:30.111Z",
+      "marketResultPubkey": "CuyR9QVZoejYCWKg2w1db2e2DkmutEJnE4GFD9KqZq1W",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558984",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Czechia",
+      "resolveAt": "2026-06-25T09:27:21.988Z",
+      "marketResultPubkey": "CDSdtGXAWmmdYQxEVHEqPCamYUNgNYyqCUBbpEWE183E",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-558985",
+      "eventId": "POLY-30615",
+      "question": "2026 FIFA World Cup Winner — Turkiye",
+      "resolveAt": "2026-06-20T08:24:39.004Z",
+      "marketResultPubkey": "G8N629rHSzkdzmcMi8NjNVmz9Ajq4riGqKNuCpRYjVvA",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-573652",
+      "eventId": "POLY-36173",
+      "question": "When will Bitcoin hit $150k? — by September 30, 2025",
+      "resolveAt": "2025-10-01T07:40:01.000Z",
+      "marketResultPubkey": "rzhfHFcBhq2Y8nMSx62roVZo2Eygn6feDF2oNUReAFv",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-573653",
+      "eventId": "POLY-36173",
+      "question": "When will Bitcoin hit $150k? — by December 31, 2025",
+      "resolveAt": "2026-01-01T09:07:41.000Z",
+      "marketResultPubkey": "4xpkihRpaqofptRTyoaAmDqf5d9R3z682P4KmpNoxdcq",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-573654",
+      "eventId": "POLY-36173",
+      "question": "When will Bitcoin hit $150k? — by March 31, 2026",
+      "resolveAt": "2026-04-01T08:23:40.011Z",
+      "marketResultPubkey": "2FRvqBwQs9LdtX96Rgs4BeZKLxWsF3Q1khLRC1A5adLB",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "no"
+    },
+    {
+      "marketId": "POLY-701497",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↑ 90,000",
+      "resolveAt": "2025-11-29T14:34:27.000Z",
+      "marketResultPubkey": "D8wM66rP81RYaUkZ3virbuSn28yu3jngpXWVURhhukYP",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-701498",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↓ 85,000",
+      "resolveAt": "2025-12-01T15:42:30.000Z",
+      "marketResultPubkey": "9Mi4NRkm21goj4zp7oeaJHqBX88ksdHC94Zik7BkrNHQ",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-701499",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↓ 75,000",
+      "resolveAt": "2026-02-02T05:59:12.000Z",
+      "marketResultPubkey": "9vJVAvTs53sfxo7ouquEhiPSTyF6vt2L7NAfGiuf5D9n",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    },
+    {
+      "marketId": "POLY-701500",
+      "eventId": "POLY-89502",
+      "question": "What price will Bitcoin hit in 2026? — ↓ 65,000",
+      "resolveAt": "2026-02-05T22:30:49.000Z",
+      "marketResultPubkey": "ChWfTsjVHfqUG74nHb3XEMDBBg6ar2HBBDxAq6yu92Bp",
+      "settlementPriceBuyYesUsd": 0,
+      "status": "closed",
+      "result": "yes"
+    }
+  ]
+}

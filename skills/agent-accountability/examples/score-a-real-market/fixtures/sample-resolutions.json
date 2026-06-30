@@ -1,0 +1,23 @@
+{
+  "provenance": {
+    "source": "SYNTHETIC-SAMPLE",
+    "baseUrl": "n/a",
+    "endpoint": "n/a",
+    "capturedAt": "n/a",
+    "note": "NOT REAL DATA. These outcomes are a hand-authored sample so the scoring example runs offline for any reviewer. Replace this file with examples/score-a-real-market/fixtures/captured-resolutions.json produced by `npm run capture-market` from a permitted (non-US/SK) region to score against REAL Jupiter Predict resolutions."
+  },
+  "markets": [
+    { "marketId": "demo-m1", "result": "yes" },
+    { "marketId": "demo-m2", "result": "no" },
+    { "marketId": "demo-m3", "result": "no" },
+    { "marketId": "demo-m4", "result": "yes" },
+    { "marketId": "demo-m5", "result": "no" },
+    { "marketId": "demo-m6", "result": "yes" },
+    { "marketId": "demo-m7", "result": "no" },
+    { "marketId": "demo-m8", "result": "yes" },
+    { "marketId": "demo-m9", "result": "no" },
+    { "marketId": "demo-m10", "result": "yes" },
+    { "marketId": "demo-m11", "result": "no" },
+    { "marketId": "demo-m12", "result": "yes" }
+  ]
+}
