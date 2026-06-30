@@ -1,0 +1,12 @@
+.DS_Store
+.cache/
+.tmp/
+.venv/
+.npm/
+.pnpm-home/
+.pnpm-store/
+.cargo/
+target/
+node_modules/
+__pycache__/
+*.py[cod]

@@ -1,0 +1,115 @@
+# Quality Checklist
+
+## Required Files
+
+- `README.md`
+- `JUDGE_GUIDE.md`
+- `PR_DESCRIPTION.md`
+- `LIVE_DEMO.md`
+- `BENCHMARK.md`
+- `REAL_ACCOUNT_PROOF.md`
+- `USER_SCENARIOS.md`
+- `EVALUATION.md`
+- `LICENSE`
+- `install.sh`
+- `skill/SKILL.md`
+- `skill/agents/openai.yaml`
+- `skill/references/source-map.md`
+- `skill/references/input-schema.md`
+- `skill/references/user-scenario-map.md`
+- `skill/references/read-only-rpc-intake.md`
+- `skill/references/operator-pain-map.md`
+- `skill/references/alert-thresholds.md`
+- `skill/references/rebalance-rubric.md`
+- `skill/references/production-runbook.md`
+- `skill/examples/demo-prompts.md`
+- `skill/examples/demo-transcripts.md`
+- `skill/examples/agent-run-outputs.md`
+- `skill/examples/full-demo-outputs.md`
+- `skill/examples/expected-output-orca.md`
+- `skill/examples/fixtures/`
+- `skill/scripts/position_scenario.py`
+- `skill/scripts/rpc_snapshot.py`
+- `skill/scripts/orca_position_decode.py`
+- `skill/scripts/orca_whirlpool_decode.py`
+- `skill/scripts/orca_real_account_proof.py`
+- `skill/scripts/orca_live_position_review.py`
+- `skill/scripts/orca_wallet_position_discovery.py`
+- `skill/scripts/orca_operations_memo.py`
+- `skill/scripts/orca_live_operations_demo.py`
+- `skill/scripts/meteora_dlmm_active_bin_review.py`
+- `skill/scripts/meteora_live_pool_review.py`
+- `skill/scripts/orca_sdk_crosscheck.mjs`
+- `validation/check_internal_paths.py`
+- `validation/check_demo_artifacts.py`
+- `validation/check_judge_artifacts.py`
+- `validation/check_user_scenarios.py`
+- `validation/resolve-node-bin.sh`
+- `validation/check_node_resolution.sh`
+- `validation/run_orca_sdk_crosscheck.sh`
+- `validation/benchmark-cases.json`
+- `validation/run_benchmark.py`
+- `validation/blind-eval-cases.json`
+- `validation/run_blind_eval.py`
+- `validation/clean-room-review.md`
+- `validation/test_position_scenario.py`
+- `validation/test_rpc_snapshot.py`
+- `validation/test_orca_position_decode.py`
+- `validation/test_orca_whirlpool_decode.py`
+- `validation/test_orca_real_account_proof.py`
+- `validation/test_orca_live_position_review.py`
+- `validation/test_orca_wallet_position_discovery.py`
+- `validation/test_orca_operations_memo.py`
+- `validation/test_orca_live_operations_demo.py`
+- `validation/test_meteora_dlmm_active_bin_review.py`
+- `validation/test_meteora_live_pool_review.py`
+- `validation/orca-live-review-replay-cases.json`
+- `validation/run_orca_live_replay.py`
+- `package.json`
+- `pnpm-lock.yaml`
+- `.github/workflows/quality-gate.yml`
+- `validation/source-url-check.md`
+
+## Content Checks
+
+- `SKILL.md` has YAML frontmatter with `name` and `description`.
+- README explains problem, install, usage examples, validation, sources, and license.
+- Judge guide gives a 60-second review path.
+- PR description gives a ready-to-paste title, summary, live proof, and verification block.
+- Live demo shows paste-account-address -> read-only Orca Position review with observed public-RPC output.
+- Wallet discovery demos show deterministic wallet/mint -> Position account -> linked Whirlpool replay and optional live public-RPC smoke.
+- Real account proof shows saved mainnet Orca Position and Whirlpool account fixtures, linked-account validation, and range status.
+- Benchmark quantifies baseline versus skill-guided behavior.
+- User scenario map covers onboarding, RPC intake, protocol review, stale data, and execution boundary.
+- Skill references are progressive and one level deep.
+- Input schema defines required fields and missing-input behavior.
+- Read-only RPC intake defines public endpoints, user endpoint override, rate-limit handling, allowed methods, helper command path, and non-execution boundaries.
+- Skill includes UI-facing metadata in `skill/agents/openai.yaml`.
+- Examples are realistic and include expected workflows.
+- Demo transcripts cover prompt, expected behavior, and validation hook.
+- Recorded agent outputs show realistic outputs for the user scenario map.
+- Full demo outputs show complete expected agent responses.
+- Fixtures and expected outputs demonstrate deterministic behavior.
+- RPC snapshot helper emits a redacted read-only JSON envelope.
+- Orca Position decoder validates 216-byte account data and discriminator before decoding fields.
+- Orca Whirlpool decoder validates 653-byte account data and discriminator before decoding fields.
+- Real account proof runner verifies Position -> Whirlpool linkage and near-upper range status from decoded ticks.
+- Live Orca Position review fetches only a user-provided Position account and its decoded linked Whirlpool account through read-only RPC.
+- Orca wallet discovery resolves wallet + position NFT mint through bounded read-only RPC methods and deterministic replay.
+- Operations memo replay validates range health, missing-input blockers, review options, read-only safety, and human approval from live-review output.
+- Live operations demo composes the live review and operations memo without adding transaction actions.
+- Meteora active-bin replay validates out-of-distribution recovery behavior without claiming live Meteora account decode.
+- Meteora live-pool review validates pool-level Data API context and blocks before user-position memos.
+- Node resolver validates `pnpm` wrapper environments where `node` is not directly on `PATH`.
+- Strict offline replay covers valid, missing, malformed, owner-mismatch, and endpoint-redaction paths for live Orca review.
+- SDK cross-check uses Orca's generated TypeScript client against the same saved fixtures and is required in GitHub Actions.
+- Unit tests cover in-range, out-of-range, invalid range, fixture CLI behavior, RPC snapshot behavior, Orca wallet discovery behavior, Orca Position decode behavior, Orca Whirlpool decode behavior, and real-account proof behavior.
+- Blind eval covers 10 judge-facing scenarios.
+- Clean-room review records weak spots, fixes, residual risks, and production-operations positioning.
+- Judge artifact checker verifies the conversion layer.
+- Benchmark runner verifies skill-guided outputs improve weak baselines.
+- Internal path references resolve.
+- Production runbook covers freshness, alert fatigue, failure modes, and human approval.
+- Financial advice boundary is explicit.
+- No placeholders remain.
+- All internal links and referenced files resolve.

@@ -1,0 +1,13 @@
+{
+  "protocol": "orca",
+  "pair": "SOL/USDC",
+  "unit": "price",
+  "risk_profile": "balanced",
+  "current_price": 171,
+  "lower_price": 125,
+  "upper_price": 180,
+  "fees": 42,
+  "rewards": 0,
+  "estimated_il": 65,
+  "rebalance_cost": 3
+}

@@ -1,0 +1,13 @@
+{
+  "protocol": "meteora",
+  "pair": "SOL/USDC",
+  "unit": "bin",
+  "risk_profile": "conservative",
+  "current_price": 221,
+  "lower_price": 190,
+  "upper_price": 216,
+  "fees": 38,
+  "rewards": 12,
+  "estimated_il": 71,
+  "rebalance_cost": 5
+}

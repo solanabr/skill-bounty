@@ -1,0 +1,15 @@
+{
+  "protocol": "meteora_dlmm",
+  "pair": "SOL/USDC",
+  "pool": "example-meteora-dlmm-pool",
+  "active_bin_id": 221,
+  "lower_bin_id": 190,
+  "upper_bin_id": 216,
+  "bin_step_bps": 20,
+  "position_liquidity": "user-provided",
+  "risk_profile": "conservative",
+  "fees": 38,
+  "rewards": 12,
+  "estimated_il": 71,
+  "rebalance_cost": 5
+}

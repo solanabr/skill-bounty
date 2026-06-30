@@ -1,0 +1,7 @@
+interface:
+  display_name: "Solana LP Manager"
+  short_description: "Operate Solana CLMM/DLMM LP positions"
+  default_prompt: "Use $solana-liquidity-position-manager to review my Solana LP position or wallet, identify missing live data, and draft a safe rebalance memo."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,33 @@
+name: quality-gate
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    env:
+      PNPM_HOME: .pnpm-home
+      XDG_CACHE_HOME: .cache
+      ORCA_SDK_CROSSCHECK_REQUIRED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20.18.0"
+      - name: Enable pnpm
+        run: |
+          corepack enable
+          corepack prepare pnpm@11.7.0 --activate
+      - name: Install SDK proof dependencies
+        run: pnpm install --frozen-lockfile --store-dir .pnpm-store
+      - name: Run official Orca SDK cross-check
+        run: pnpm run orca:sdk-crosscheck
+      - name: Run pre-submit gate
+        run: pnpm run pre-submit

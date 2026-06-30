@@ -1,0 +1,72 @@
+{
+  "description": "Deterministic replay for Orca wallet-to-position discovery. The Position and Whirlpool accounts are real saved mainnet fixtures; the wallet/token-account envelope is a replay fixture so this demo does not depend on public RPC rate limits.",
+  "wallet": "ReplayWallet111111111111111111111111111111",
+  "position_mint": "8Z5CSy3GdiPwgGdRNbErazVT2sHJiipmyVnzyMcZVnSo",
+  "endpoint": "https://api.mainnet.solana.com",
+  "commitment": "finalized",
+  "timeout": 10,
+  "max_candidates": 1,
+  "max_positions": 1,
+  "responses": [
+    {
+      "method": "getTokenAccountsByOwner",
+      "result": {
+        "context": {
+          "slot": 429734229
+        },
+        "value": [
+          {
+            "pubkey": "ReplayTokenAcct1111111111111111111111111111",
+            "account": {
+              "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+              "data": {
+                "program": "spl-token",
+                "parsed": {
+                  "type": "account",
+                  "info": {
+                    "owner": "ReplayWallet111111111111111111111111111111",
+                    "mint": "8Z5CSy3GdiPwgGdRNbErazVT2sHJiipmyVnzyMcZVnSo",
+                    "tokenAmount": {
+                      "amount": "1",
+                      "decimals": 0,
+                      "uiAmountString": "1"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "method": "getProgramAccounts",
+      "result": [
+        {
+          "pubkey": "115bG5K7bMuWuNaVeJZduFn2xrzeLYFibKTQGtMEbea",
+          "account_fixture": "orca-mainnet-position-account.json"
+        }
+      ]
+    },
+    {
+      "method": "getAccountInfo",
+      "pubkey": "115bG5K7bMuWuNaVeJZduFn2xrzeLYFibKTQGtMEbea",
+      "result": {
+        "context": {
+          "slot": 429734230
+        },
+        "value_fixture": "orca-mainnet-position-account.json"
+      }
+    },
+    {
+      "method": "getAccountInfo",
+      "pubkey": "Gs3orrTSG2RvS5mCHhffQf3D4hZK65zrd5VzCQEGm53A",
+      "result": {
+        "context": {
+          "slot": 429734263
+        },
+        "value_fixture": "orca-mainnet-whirlpool-account.json"
+      }
+    }
+  ]
+}

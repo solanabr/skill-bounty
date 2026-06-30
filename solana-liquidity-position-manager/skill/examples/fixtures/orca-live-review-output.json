@@ -1,0 +1,34 @@
+{
+  "commitment": "finalized",
+  "distance_to_lower_ticks": 1558,
+  "distance_to_upper_ticks": 1,
+  "endpoint": "https://api.mainnet.solana.com",
+  "fee_owed_a": "0",
+  "fee_owed_b": "0",
+  "monitoring_urgency": "high",
+  "pool_liquidity": "269542103700533557",
+  "position_account": "115bG5K7bMuWuNaVeJZduFn2xrzeLYFibKTQGtMEbea",
+  "position_context_slot": 429748230,
+  "position_links_to_whirlpool": true,
+  "position_liquidity": "269542103700533557",
+  "range_status": "in_range",
+  "review_type": "live_orca_position_review",
+  "safety": {
+    "builds_rebalance_transaction": false,
+    "read_only": true,
+    "rpc_methods": [
+      "getAccountInfo",
+      "getAccountInfo"
+    ],
+    "signs_or_submits_transactions": false,
+    "uses_private_keys": false
+  },
+  "tick_current_index": 92524,
+  "tick_lower_index": 90966,
+  "tick_spacing": 1,
+  "tick_upper_index": 92525,
+  "token_mint_a": "So11111111111111111111111111111111111111112",
+  "token_mint_b": "J2QG2sdM6ej9tYmWdiK6DYcjn3WDxyqUWSYdHsRkyt1S",
+  "whirlpool_account": "Gs3orrTSG2RvS5mCHhffQf3D4hZK65zrd5VzCQEGm53A",
+  "whirlpool_context_slot": 429748231
+}
