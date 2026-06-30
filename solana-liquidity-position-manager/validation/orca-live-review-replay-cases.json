@@ -1,0 +1,47 @@
+[
+  {
+    "id": "valid_live_position_replay",
+    "position_fixture": "skill/examples/fixtures/orca-mainnet-position-account.json",
+    "whirlpool_fixture": "skill/examples/fixtures/orca-mainnet-whirlpool-account.json",
+    "expect": {
+      "range_status": "in_range",
+      "distance_to_upper_ticks": 1,
+      "position_links_to_whirlpool": true,
+      "monitoring_urgency": "high"
+    }
+  },
+  {
+    "id": "redacted_endpoint_replay",
+    "endpoint": "https://rpc.example/private/path?api-key=secret",
+    "position_fixture": "skill/examples/fixtures/orca-mainnet-position-account.json",
+    "whirlpool_fixture": "skill/examples/fixtures/orca-mainnet-whirlpool-account.json",
+    "expect": {
+      "endpoint": "https://rpc.example/<redacted>",
+      "position_links_to_whirlpool": true
+    }
+  },
+  {
+    "id": "missing_position_blocks",
+    "position_value": null,
+    "expect_error": "position account not found"
+  },
+  {
+    "id": "missing_whirlpool_blocks",
+    "position_fixture": "skill/examples/fixtures/orca-mainnet-position-account.json",
+    "whirlpool_value": null,
+    "expect_error": "whirlpool account not found"
+  },
+  {
+    "id": "wrong_position_discriminator_blocks",
+    "position_fixture": "skill/examples/fixtures/orca-mainnet-position-account.json",
+    "position_mutation": "wrong_discriminator",
+    "expect_error": "discriminator"
+  },
+  {
+    "id": "wrong_whirlpool_owner_blocks",
+    "position_fixture": "skill/examples/fixtures/orca-mainnet-position-account.json",
+    "whirlpool_fixture": "skill/examples/fixtures/orca-mainnet-whirlpool-account.json",
+    "whirlpool_owner": "11111111111111111111111111111111",
+    "expect_error": "owner mismatch"
+  }
+]

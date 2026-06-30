@@ -1,0 +1,14 @@
+{
+  "description": "Synthetic Orca Whirlpools Position account fixture using the Orca Position layout with 216 bytes.",
+  "layout_source": "https://github.com/orca-so/whirlpools/blob/main/programs/whirlpool/src/state/position.rs",
+  "data_base64": "qryP5HpA99ABAgMEBQYHCAkKCwwNDg8QERITFBUWFxgZGhscHR4fIGVmZ2hpamtsbW5vcHFyc3R1dnd4eXp7fH1+f4CBgoOE0go/Tu7gc8P2D+mOAQAAALRS//9MrQAAx3EcBxrFfrL69ARnAQAAABCkAAAAAAAAjuM4DjSK/WT16QnOAgAAACgdAQAAAAAAVVVVFU5PfBfw3g41BAAAAAsAAAAAAAAAHMdxHGgU+8nq0xOcBQAAABYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "expected": {
+    "data_length": 216,
+    "discriminator_hex": "aabc8fe47a40f7d0",
+    "liquidity": "123456789012345678901234567890",
+    "tick_lower_index": -44364,
+    "tick_upper_index": 44364,
+    "fee_owed_a": "42000",
+    "fee_owed_b": "73000"
+  }
+}

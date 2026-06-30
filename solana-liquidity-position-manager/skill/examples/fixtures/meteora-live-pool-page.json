@@ -1,0 +1,49 @@
+{
+  "total": 115623,
+  "pages": 115623,
+  "current_page": 1,
+  "page_size": 1,
+  "data": [
+    {
+      "address": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6",
+      "name": "SOL-USDC",
+      "token_x": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "decimals": 9,
+        "is_verified": true
+      },
+      "token_y": {
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "name": "USD Coin",
+        "symbol": "USDC",
+        "decimals": 6,
+        "is_verified": true
+      },
+      "reserve_x": "EYj9xKw6ZszwpyNibHY7JD5o3QgTVrSdcBp1fMJhrR9o",
+      "reserve_y": "CoaxzEh8p5YyGLcj36Eo3cUThVJxeKCs7qvLAGDYwBcz",
+      "token_x_amount": 24721.625015002,
+      "token_y_amount": 1456077.697243,
+      "pool_config": {
+        "bin_step": 4,
+        "base_fee_pct": 0.04,
+        "max_fee_pct": 0.0,
+        "protocol_fee_pct": 5.0,
+        "collect_fee_mode": 0
+      },
+      "dynamic_fee_pct": 0.0008458,
+      "tvl": 3295647.383024684,
+      "current_price": 74.4311710961274,
+      "apr": 0.6358355477102718,
+      "apy": 910.926814789292,
+      "volume": {
+        "24h": 50361731.59012374
+      },
+      "fees": {
+        "24h": 20954.89758845424
+      },
+      "is_blacklisted": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "solana-liquidity-position-manager-proof",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.7.0",
+  "scripts": {
+    "test": "python3 -m unittest discover -s validation -p 'test_*.py'",
+    "eval": "python3 validation/run_blind_eval.py && python3 validation/run_benchmark.py && python3 validation/run_orca_live_replay.py",
+    "demo": "python3 skill/scripts/orca_live_position_review.py --position-account 115bG5K7bMuWuNaVeJZduFn2xrzeLYFibKTQGtMEbea --format markdown --timeout 20",
+    "demo:memo": "python3 skill/scripts/orca_operations_memo.py --input-json skill/examples/fixtures/orca-live-review-output.json --format markdown",
+    "demo:full": "python3 skill/scripts/orca_live_operations_demo.py --format markdown --timeout 20",
+    "demo:wallet": "python3 skill/scripts/orca_wallet_position_discovery.py --input-json skill/examples/fixtures/orca-wallet-position-discovery.json --review-first --format markdown",
+    "demo:wallet:live": "python3 skill/scripts/orca_wallet_position_discovery.py --wallet 2DUrmAiPUDTgabrrQQtdcsCRR3V78Au9kUyEqM4Xw5hE --position-mint 8Z5CSy3GdiPwgGdRNbErazVT2sHJiipmyVnzyMcZVnSo --review-first --format markdown --timeout 30",
+    "demo:meteora": "python3 skill/scripts/meteora_dlmm_active_bin_review.py --input-json skill/examples/fixtures/meteora-active-bin-out.json --format markdown",
+    "demo:meteora-live": "python3 skill/scripts/meteora_live_pool_review.py --format markdown --timeout 20",
+    "smoke": "bash install.sh --dest .tmp/npm-smoke-skills >/dev/null && test -f .tmp/npm-smoke-skills/solana-liquidity-position-manager/SKILL.md",
+    "validate": "ORCA_SDK_CROSSCHECK_REQUIRED=1 bash validation/quality-gate.sh",
+    "pre-submit": "pnpm run validate && pnpm run eval && pnpm run smoke && pnpm run demo:memo && pnpm run demo:wallet && pnpm run demo:meteora",
+    "orca:sdk-crosscheck": "bash validation/run_orca_sdk_crosscheck.sh"
+  },
+  "dependencies": {
+    "@orca-so/whirlpools-client": "7.0.0",
+    "@solana/kit": "5.5.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
