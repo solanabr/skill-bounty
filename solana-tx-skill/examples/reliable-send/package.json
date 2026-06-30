@@ -1,0 +1,26 @@
+{
+  "name": "@solana-tx-skill/reliable-send",
+  "version": "0.1.0",
+  "description": "Reference implementation of the solana-tx-skill reliable send pipeline + tx-doctor diagnostic. Dry-run safe by default.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "tx-doctor": "./bin/tx-doctor.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "doctor": "tsx bin/tx-doctor.ts"
+  },
+  "dependencies": {
+    "@solana-program/compute-budget": "^0.7.0",
+    "@solana-program/system": "^0.7.0",
+    "@solana/kit": "^2.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.21",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
