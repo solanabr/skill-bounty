@@ -1,0 +1,15 @@
+node_modules/
+demo/node_modules/
+demo/.next/
+demo/.vercel/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+.idea/
+.vscode/
+dist/
+coverage/
+.turbo/
+*.tsbuildinfo
