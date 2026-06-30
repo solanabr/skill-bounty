@@ -139,7 +139,7 @@ if (isSolanaError(e, SOLANA_ERROR__JSON_RPC__SERVER_ERROR_SEND_TRANSACTION_PREFL
 
 ## Legacy (web3.js v1) interop
 
-If you're stuck on v1, `connection.confirmTransaction({ signature, blockhash, lastValidBlockHeight })` is the supported confirmation shape (the bare-signature overload is deprecated). For new code, prefer Kit. Boundary patterns: solana-dev → [kit-web3-interop.md](../solana-dev/kit-web3-interop.md).
+If you're stuck on v1, `connection.confirmTransaction({ signature, blockhash, lastValidBlockHeight })` is the supported confirmation shape (the bare-signature overload is deprecated). For new code, prefer Kit. Boundary patterns: solana-dev → [kit-web3-interop.md](https://github.com/solana-foundation/solana-dev-skill/blob/main/skill/references/kit-web3-interop.md).
 
 ## Redundancy
 

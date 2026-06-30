@@ -6,7 +6,7 @@ user-invocable: true
 
 # Solana Transaction Reliability Skill
 
-> **Extends**: [solana-dev-skill](../solana-dev/SKILL.md) — Core Solana development (programs, frontend, testing, security)
+> **Extends**: [solana-dev-skill](https://github.com/solana-foundation/solana-dev-skill/blob/main/skill/SKILL.md) — Core Solana development (programs, frontend, testing, security)
 
 Landing a transaction is the single most common operational failure on Solana: dropped transactions, blockhash expiry, under-budgeted compute, mis-bid priority fees, and silent preflight failures. This skill encodes the full "make it land, then prove it landed" lifecycle so an agent writes a robust send path the first time instead of a flaky one.
 
@@ -40,9 +40,9 @@ Use this skill when the user asks about:
 - "Why didn't this signature land?" — post-mortem on a failed/dropped tx
 
 ### Program Authoring (Delegate to Core Skill)
-- Writing the Anchor/Pinocchio program itself → [programs-anchor.md](../solana-dev/programs-anchor.md)
-- Client/wallet framework setup → [frontend-framework-kit.md](../solana-dev/frontend-framework-kit.md)
-- Security review of program logic → [security.md](../solana-dev/security.md)
+- Writing the Anchor/Pinocchio program itself → [programs-anchor.md](https://github.com/solana-foundation/solana-dev-skill/blob/main/skill/references/programs/anchor.md)
+- Client/wallet framework setup → [frontend-framework-kit.md](https://github.com/solana-foundation/solana-dev-skill/blob/main/skill/references/frontend-framework-kit.md)
+- Security review of program logic → [security.md](https://github.com/solana-foundation/solana-dev-skill/blob/main/skill/references/security.md)
 
 ## Default Stack Decisions (Opinionated, June 2026)
 
@@ -121,13 +121,13 @@ This skill ships an executable companion at `examples/reliable-send/` (not just 
 
 ### Core Solana Dev Skills (from solana-dev-skill)
 
-> Provided by [solana-dev-skill](../solana-dev/SKILL.md) — install if not present.
+> Provided by [solana-dev-skill](https://github.com/solana-foundation/solana-dev-skill/blob/main/skill/SKILL.md) — install if not present.
 
-- [frontend-framework-kit.md](../solana-dev/frontend-framework-kit.md) — Wallet connection, React hooks
-- [kit-web3-interop.md](../solana-dev/kit-web3-interop.md) — Kit ↔ web3.js v1 boundary
-- [programs-anchor.md](../solana-dev/programs-anchor.md) — Anchor programs
-- [testing.md](../solana-dev/testing.md) — LiteSVM, Mollusk, Surfpool (test your send path locally)
-- [security.md](../solana-dev/security.md) — Program + client security checklist
+- [frontend-framework-kit.md](https://github.com/solana-foundation/solana-dev-skill/blob/main/skill/references/frontend-framework-kit.md) — Wallet connection, React hooks
+- [kit-web3-interop.md](https://github.com/solana-foundation/solana-dev-skill/blob/main/skill/references/kit-web3-interop.md) — Kit ↔ web3.js v1 boundary
+- [programs-anchor.md](https://github.com/solana-foundation/solana-dev-skill/blob/main/skill/references/programs/anchor.md) — Anchor programs
+- [testing.md](https://github.com/solana-foundation/solana-dev-skill/blob/main/skill/references/testing.md) — LiteSVM, Mollusk, Surfpool (test your send path locally)
+- [security.md](https://github.com/solana-foundation/solana-dev-skill/blob/main/skill/references/security.md) — Program + client security checklist
 
 ---
 

@@ -45,7 +45,7 @@ if (sim.value.err) {
 | `BlockhashNotFound` | Blockhash stale at send | Transient — rebuild ([sending-and-confirming.md](sending-and-confirming.md)) |
 | `AccountInUse` / hot account | Write contention | Higher fee or Jito ([jito-bundles.md](jito-bundles.md)) |
 
-For decoding custom program error codes against an IDL or source, hand off to solana-dev → [security.md](../solana-dev/security.md) and the program's IDL.
+For decoding custom program error codes against an IDL or source, hand off to solana-dev → [security.md](https://github.com/solana-foundation/solana-dev-skill/blob/main/skill/references/security.md) and the program's IDL.
 
 ## When to simulate
 
