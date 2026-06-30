@@ -1,0 +1,28 @@
+{
+  "name": "token-2022-examples",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Runnable examples for the token-2022 Solana agent skill: mint with metadata, transfer fees, and extension detection.",
+  "type": "module",
+  "scripts": {
+    "metadata": "tsx examples/create-mint-with-metadata.ts",
+    "transfer-fee": "tsx examples/transfer-fee.ts",
+    "read": "tsx examples/read-extensions.ts",
+    "transfer-fee:kit": "tsx examples/kit-v2/transfer-fee-kit.ts",
+    "metadata:kit": "tsx examples/kit-v2/create-mint-with-metadata-kit.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@solana-program/system": "^0.7.0",
+    "@solana-program/token-2022": "^0.4.0",
+    "@solana/kit": "^2.1.0",
+    "@solana/spl-token": "^0.4.9",
+    "@solana/spl-token-metadata": "^0.1.6",
+    "@solana/web3.js": "^1.98.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

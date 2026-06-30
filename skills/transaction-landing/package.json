@@ -1,0 +1,28 @@
+{
+  "name": "transaction-landing-examples",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Runnable examples for the transaction-landing Solana agent skill: compute budget, priority fees, Jito bundles, and a smart-send retry loop.",
+  "type": "module",
+  "scripts": {
+    "priority-fees": "tsx examples/priority-fees-web3js.ts",
+    "helius": "tsx examples/helius-priority-fee-estimate.ts",
+    "jito": "tsx examples/jito-bundle.ts",
+    "smart-send": "tsx examples/smart-send-with-retries.ts",
+    "priority-fees:kit": "tsx examples/kit-v2/priority-fees-kit.ts",
+    "jito:kit": "tsx examples/kit-v2/jito-bundle-kit.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@solana-program/compute-budget": "^0.7.0",
+    "@solana-program/system": "^0.7.0",
+    "@solana/kit": "^2.1.0",
+    "@solana/web3.js": "^1.98.0",
+    "bs58": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
