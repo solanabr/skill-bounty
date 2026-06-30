@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arcium Auditor"
+  short_description: "Security-audit encrypted Solana (Arcium MPC) programs — the vuln classes generic auditors miss"
+  default_prompt: "Audit this Arcium program. Walk the 9 Arcium-specific checks (ArgBuilder fidelity, .account() offset drift, callback trust root, three-way ordering, abort-path lock clearing, in-circuit overflow, ciphertext fund binding, nonce/first_bet retry init, rent floor) plus verify_output, comp-def supply chain, and oracle binding. Then produce an auditor report."

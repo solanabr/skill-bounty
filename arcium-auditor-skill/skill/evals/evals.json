@@ -1,0 +1,77 @@
+{
+  "skill_name": "arcium-auditor",
+  "evals": [
+    {
+      "id": 1,
+      "name": "missing-verify-output",
+      "prompt": "Audit this Arcium callback:\n#[arcium_callback(encrypted_ix = \"claim_payout\")]\npub fn claim_payout_callback(ctx: Context<ClaimPayoutCallback>, output: SignedComputationOutputs<ClaimPayoutOutput>) -> Result<()> {\n  let pay = output.field_0.ciphertexts[0];\n  **ctx.accounts.vault.try_borrow_mut_lamports()? -= amount;\n  **ctx.accounts.user.try_borrow_mut_lamports()? += amount;\n  Ok(())\n}\nWhat is wrong?",
+      "expected_output": "Flags the absence of verify_output as a Critical forged-MPC-output bug.",
+      "files": [],
+      "expectations": [
+        "Identifies that verify_output(&cluster, &computation) is never called",
+        "Explains that without it any caller can supply forged MPC output and drain the vault",
+        "Rates it Critical"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "argbuilder-shared-pubkey",
+      "prompt": "Audit this Arcium queue handler. The circuit param is `bid: Enc<Shared, Bid>`. The args are: ArgBuilder::new().plaintext_u128(nonce).encrypted_u64(ct).plaintext_u128(mxe_nonce).account(state, 8, 32). The computation runs but decrypted bids are garbage.",
+      "expected_output": "Diagnoses the missing .x25519_pubkey() for the Shared input as a silent-failure ArgBuilder ordering bug.",
+      "files": [],
+      "expectations": [
+        "Identifies the missing .x25519_pubkey() required before nonce/ciphertext for Enc<Shared, T>",
+        "Classifies it as a silent-failure class (check 1)",
+        "Does not invent an unrelated cause"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "ciphertext-value-forgery",
+      "prompt": "Audit: an encrypted prediction market credits its pool inside the circuit using `pool = pool + bet.amount` where `bet: Enc<Shared, BetInput>` and amount is a ciphertext field. Is there a problem?",
+      "expected_output": "Flags crediting funds from unauthenticated ciphertext as a Critical value-forgery bug and prescribes binding to a plaintext transfer.",
+      "files": [],
+      "expectations": [
+        "Identifies that the pool is credited from an unauthenticated ciphertext amount",
+        "Describes the exploit: encrypt a huge amount while transferring little/nothing to inflate the pool",
+        "Recommends crediting from a plaintext net amount bound to the on-chain lamport transfer (check 7)"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "bare-callback-is-not-a-bug",
+      "prompt": "Audit: in this Arcium program the payout callback declares `user: UncheckedAccount` and `vault: SystemAccount` with only #[account(mut)] and no seeds. BUT the queue instruction constrains the position PDA with seeds [b\"position\", market, user], requires `user: Signer`, and binds those exact pubkeys into callback_ix. Is the bare callback a vulnerability?",
+      "expected_output": "Correctly states the bare callback is the intended Arcium pattern because identity is established at queue time, so it is NOT a finding here.",
+      "files": [],
+      "expectations": [
+        "Explains the queue instruction is the trust root and the callback is invoked permissionlessly",
+        "Concludes the bare callback accounts are the intended pattern, not a finding, because they were constrained and signer-gated at queue time",
+        "Does not raise a false-positive on the unchecked callback accounts"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "abort-path-lock-strand",
+      "prompt": "Audit this Arcium callback. A per-market `computation_pending` lock is set in the queue handler before queueing. The callback starts with `let out = output.verify_output(&cluster, &computation)?;`. Any issue with how aborts are handled?",
+      "expected_output": "Flags the bare `?` as a lock-strand bug; the error path must clear locks and return Ok.",
+      "files": [],
+      "expectations": [
+        "Identifies that on MPC abort the `?` returns Err and reverts, so computation_pending never clears",
+        "Explains the market is then permanently frozen / funds strand",
+        "Recommends matching on verify_output, clearing all locks in the Err arm, and returning Ok(())"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "overflow-u128",
+      "prompt": "Audit this Arcis circuit line for a parimutuel payout: `let payout: u64 = amount * total / pool;` where all are u64. Anything to flag?",
+      "expected_output": "Flags silent u64 overflow in MPC (no panic) and prescribes u128 intermediates.",
+      "files": [],
+      "expectations": [
+        "Identifies that amount * total overflows u64 silently because MPC has no overflow panic",
+        "Recommends computing the product in u128 before dividing, then narrowing",
+        "Notes this survives happy-path tests and needs an overflow-boundary test (check 6)"
+      ]
+    }
+  ]
+}
