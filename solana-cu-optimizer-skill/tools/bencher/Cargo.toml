@@ -1,0 +1,23 @@
+[package]
+name = "cu-bencher"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Mollusk-based compute-unit bencher for the cu-optimizer skill. Writes compute_units.md."
+
+[[bin]]
+name = "cu-bencher"
+path = "src/main.rs"
+
+# Pinned to current Mollusk (see ../../skill/resources.md). The off-chain types MUST match
+# the exact solana crate versions mollusk-svm 0.13.4 depends on, or the bencher's Instruction
+# / Account / Pubkey types won't unify with mollusk's API. mollusk 0.13.4 builds on the
+# solana 3.x crate line for account/instruction, so we depend on those granular crates
+# directly rather than the solana-sdk umbrella (which would pull a conflicting 4.x line).
+# Verified with `cargo tree -p mollusk-svm`.
+[dependencies]
+mollusk-svm = "0.13.4"
+mollusk-svm-bencher = "0.13.4"
+solana-account = "3.4.0"
+solana-instruction = "3.3.0"
+solana-pubkey = { version = "4.1.0", features = ["curve25519"] } # curve25519 => find_program_address

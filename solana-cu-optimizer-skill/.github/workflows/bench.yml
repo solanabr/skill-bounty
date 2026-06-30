@@ -1,0 +1,56 @@
+name: cu-bench
+
+# Builds the example program and benchmarks CU with Mollusk on the CI toolchain.
+# If a committed baseline (tools/bencher/baseline.md) exists, it gates against it and fails
+# on a regression past threshold. If not, it SEEDS one from this run and uploads it as an
+# artifact (no fabricated numbers are ever committed — the baseline is always measured).
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  bench:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install Agave (Solana) toolchain
+        run: |
+          sh -c "$(curl -sSfL https://release.anza.xyz/v4.1.0/install)"
+          echo "$HOME/.local/share/solana/install/active_release/bin" >> "$GITHUB_PATH"
+
+      - name: Show versions
+        run: |
+          rustc --version
+          solana --version
+
+      - name: Build + bench (measured on this toolchain)
+        run: make bench
+
+      - name: Gate against baseline (or seed it)
+        run: |
+          if [ -f tools/bencher/baseline.md ]; then
+            echo "Baseline found — gating."
+            node tools/cu-diff/cu-diff.mjs \
+              --baseline tools/bencher/baseline.md \
+              --current  tools/bencher/out/compute_units.md \
+              --max-pct 2 --max-abs 500
+          else
+            echo "No committed baseline. Seeding from this run (commit tools/bencher/baseline.md to enable gating)."
+            cp tools/bencher/out/compute_units.md tools/bencher/baseline.md
+          fi
+
+      - name: Upload measured report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: compute_units
+          path: tools/bencher/out/compute_units.md

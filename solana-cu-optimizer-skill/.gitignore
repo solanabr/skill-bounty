@@ -1,0 +1,24 @@
+# Rust / SBF build artifacts
+target/
+**/target/
+*.so
+test-ledger/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Bench / eval outputs (regenerated locally; baselines are committed explicitly)
+tools/bencher/out/
+tools/evals/out/
+*.tmp
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Installed core skill (cloned by install.sh; never commit a copy)
+skill/solana-dev/
+skill/solana-dev-skill/
