@@ -17,9 +17,8 @@ This skill extends Codex with a production-oriented Solana Anchor workflow:
 
 - `install.sh` passes shell syntax validation.
 - Skill routing and trigger metadata were reviewed with `rg`.
-- Local Anchor CLI, AVM, and Solana CLI setup was installed and repaired during validation.
-- A disposable Anchor 1.1.2 fixture was created and `anchor test` completed successfully.
-- Validation findings were folded back into the skill docs, including Anchor 1.1.2 Rust/LiteSVM scaffold behavior and failure-mode anti-patterns.
+- A disposable Anchor fixture was created and `anchor test` completed successfully.
+- Toolchain and scaffold findings were converted into reusable anti-pattern guidance rather than incident-log notes.
 
 ## Structure
 
