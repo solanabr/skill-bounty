@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  schedule:
+    # Weekly drift check — re-verify the documented examples against the live APIs,
+    # so an upstream change that breaks a ✅ example surfaces here, not in a user's agent.
+    - cron: "0 13 * * 1"
+
+jobs:
+  validate:
+    name: validate structure
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/validate-skill.sh
+
+  live-examples:
+    name: verify examples against live APIs
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Jupiter is keyless and always runs. Helius DAS runs only if the secret is set.
+      - run: bash tests/verify-live-examples.sh
+        env:
+          HELIUS_API_KEY: ${{ secrets.HELIUS_API_KEY }}
