@@ -1,0 +1,19 @@
+{
+  "name": "x402-payment-skill",
+  "version": "1.0.0",
+  "description": "Production-grade x402 payment skill for Solana agents — full lifecycle: policy gate, human approval, idempotent settlement, proof bundle",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "x402-run": "bin/x402-run.mjs" },
+  "scripts": {
+    "start": "node bin/x402-run.mjs",
+    "dry-run": "node bin/x402-run.mjs",
+    "test": "bash test/smoke.sh"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["solana", "ai-kit", "x402", "agent", "payments", "a2a", "policy", "proof"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DGuedz/x402-payment-skill"
+  }
+}
