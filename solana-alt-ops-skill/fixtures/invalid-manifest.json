@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "cluster": "mainnet-beta",
+  "tables": [
+    {
+      "name": "bad",
+      "mode": "frozen",
+      "authority": "11111111111111111111111111111111",
+      "purpose": "too short",
+      "reviewedAt": "not-a-date",
+      "reviewedBy": "x",
+      "addresses": [
+        "not-a-public-key",
+        "not-a-public-key"
+      ],
+      "staticAddresses": []
+    }
+  ]
+}

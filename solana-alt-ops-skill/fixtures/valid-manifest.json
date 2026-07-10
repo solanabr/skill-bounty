@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "cluster": "devnet",
+  "tables": [
+    {
+      "name": "swap-route-core-v1",
+      "address": null,
+      "mode": "mutable",
+      "authority": "11111111111111111111111111111111",
+      "changeControl": "multisig proposal with independent manifest review",
+      "purpose": "Stable non-signer program and route accounts for the v0 route compiler.",
+      "reviewedAt": "2026-07-10",
+      "reviewedBy": "protocol-ops",
+      "addresses": [
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "So11111111111111111111111111111111111111112"
+      ],
+      "staticAddresses": [
+        "11111111111111111111111111111111"
+      ]
+    }
+  ]
+}
