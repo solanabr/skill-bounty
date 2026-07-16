@@ -1,0 +1,3 @@
+[submodule "solana-subscriptions-skill"]
+	path = solana-subscriptions-skill
+	url = https://github.com/Dillxn/solana-subscriptions-skill.git
