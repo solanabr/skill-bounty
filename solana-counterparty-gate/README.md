@@ -1,8 +1,8 @@
 # solana-counterparty-gate
 
 > **Canonical, live repo:** https://github.com/solsentry/solana-counterparty-gate
-> (MIT · `tests/smoke.sh` green against the live API · continuously updated). The
-> files in this directory are a **vendored snapshot at commit `9993745`** for
+> (MIT · `tests/smoke.sh` runs against the live API · continuously updated). The
+> files in this directory are a **vendored snapshot at commit `c253e7c`** for
 > review convenience — clone the canonical repo to run the installer / submodule it.
 
 A skill for **operator-level counterparty risk** on Solana — for **Claude Code,
@@ -52,7 +52,7 @@ proof. *Evidence from a live system, not a methodology document.*
 | [`skill/cluster-graph.md`](skill/cluster-graph.md) | Operator / bot-cluster network exploration |
 | [`skill/br-scams.md`](skill/br-scams.md) | Brazil-context scam patterns (PT) |
 | [`skill/interpreting-scores.md`](skill/interpreting-scores.md) | How to read tiers honestly — `UNKNOWN` ≠ safe |
-| [`skill/calibration.md`](skill/calibration.md) | ★ Worked, dated, reproducible verdicts on real addresses — live data vs methodology, per-tier precision, FP transparency |
+| [`skill/calibration.md`](skill/calibration.md) | ★ Worked, dated, reproducible verdicts on real addresses — live data vs methodology, outcome audit trail, FP transparency |
 | [`skill/operator-history.md`](skill/operator-history.md) | Cross-launch deploy timeline behind a verdict — cadence, span, per-launch outcomes |
 | [`commands/`](commands/) | `/check-counterparty`, `/check-token` slash commands |
 | [`agents/counterparty-analyst.md`](agents/counterparty-analyst.md) | Multi-address screening / written report (sonnet) |
@@ -64,11 +64,16 @@ proof. *Evidence from a live system, not a methodology document.*
 ```bash
 bash tests/smoke.sh        # endpoints live + schema OK
 
-# Gate a counterparty's deployer before composing. Example: a real, confirmed
-# CRITICAL serial rug operator — the count is volatile, so read it live yourself:
-curl -s https://api.solsentry.app/v1/operator/4kxscuteRLQdNiTXA33YYsvywAPNA6DQTifswxjL5pH1 \
+# Gate a counterparty's deployer before composing:
+curl -s https://api.solsentry.app/v1/operator/<DEPLOYER_WALLET> \
   | jq '{risk_level, confirmed_rugs, total_tokens, rug_rate_pct, patterns}'
 # CRITICAL deployer → don't compose / require immutable program + circuit breaker.
+
+# Check a token, then audit the call. Example: a mint scored CRITICAL and later
+# resolved as a confirmed scam:
+curl -s https://api.solsentry.app/v1/token/6n6iS9z5Lz3zMfrGHascQov4ZJu939DRVLUpmAjC55ch | jq '{risk_level, risk_score}'
+curl -s https://api.solsentry.app/v1/predictions/6n6iS9z5Lz3zMfrGHascQov4ZJu939DRVLUpmAjC55ch \
+  | jq '.predictions[] | {predicted_risk, was_correct, final_outcome}'
 
 # Preview a transaction before signing (authority-grab detectors):
 curl -s -X POST https://api.solsentry.app/v1/tx-preview \
@@ -121,8 +126,9 @@ bash tests/smoke.sh
 ## Honesty contract
 
 Every verdict is **auditable per-mint** at `/v1/predictions/{mint}` — no opaque
-score. Precision is reported per tier (CRITICAL / HIGH / MEDIUM), pulled live
-from [`/v1/stats`](https://api.solsentry.app/v1/stats). `UNKNOWN` is surfaced as
+score. The track record is stated as a count of outcome-tracked predictions, read
+live from [`/v1/stats`](https://api.solsentry.app/v1/stats), never as a bare
+precision percentage. `UNKNOWN` is surfaced as
 `UNKNOWN`, never silently coerced to "safe".
 
 SolSentry is **open-core**: the [`@solsentry/mcp`](https://www.npmjs.com/package/@solsentry/mcp)
